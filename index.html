@@ -1,2 +1,2313 @@
-<!doctype html>
-<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><meta name="theme-color" content="#101014"/><meta name="description" content="Cricket Connect — where cricketing dreams meet global opportunities."/><title>Cricket Connect | The Game. The Opportunity.</title></head><body><div id="root"></div><script type="module" src="/src/main.jsx"></script></body></html>
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elite Cricket Club, Silpara | Beyond Boundaries. Beyond Borders.</title>
+  <meta name="description" content="Elite Cricket Club, Silpara (Kolkata, India) — Connecting cricketing passion with global opportunities through domestic tournaments, international cricket tours, corporate cricket, and club partnerships." />
+  <meta name="keywords" content="Cricket Club in Kolkata, Cricket Tournament Organiser in Kolkata, Cricket Tournaments in India, International Cricket Tours from India, Cricket Club International Tours, Corporate Cricket Tournaments" />
+  <meta property="og:title" content="Elite Cricket Club, Silpara | Beyond Boundaries. Beyond Borders." />
+  <meta property="og:description" content="From competitive domestic tournaments to international cricket tours, Elite Cricket Club connects players and cricket communities across borders." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Montserrat, Poppins, Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800;900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              red: '#C8102E',
+              deep: '#A30D24',
+              accent: '#E31837',
+              charcoal: '#151515',
+              dark: '#101010',
+              gold: '#C5A15B',
+              light: '#F4F4F4'
+            }
+          },
+          fontFamily: {
+            heading: ['Montserrat', 'sans-serif'],
+            subheading: ['Poppins', 'sans-serif'],
+            body: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Structured Data (Schema.org SportsOrganization) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SportsOrganization",
+    "name": "Elite Cricket Club, Silpara",
+    "sport": "Cricket",
+    "slogan": "BEYOND BOUNDARIES. BEYOND BORDERS.",
+    "description": "Cricket Club, Tournament Organiser, International Cricket Tours, and Corporate Cricket platform headquartered in Silpara, Kolkata, West Bengal, India.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Silpara, Kolkata",
+      "addressRegion": "West Bengal",
+      "addressCountry": "IN"
+    },
+    "areaServed": ["India", "England", "South Africa", "Kenya", "United Arab Emirates", "Australia"]
+  }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #151515;
+      background-color: #FFFFFF;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Montserrat', sans-serif;
+    }
+    .font-subheading {
+      font-family: 'Poppins', sans-serif;
+    }
+    .hero-gradient {
+      background: linear-gradient(115deg, rgba(16, 16, 16, 0.94) 0%, rgba(21, 21, 21, 0.85) 48%, rgba(200, 16, 46, 0.72) 100%);
+    }
+    .red-gradient {
+      background: linear-gradient(135deg, #C8102E 0%, #A30D24 100%);
+    }
+    .gold-border {
+      border-color: #C5A15B;
+    }
+    .fade-in {
+      animation: fadeIn 0.35s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #101010; }
+    ::-webkit-scrollbar-thumb { background: #C8102E; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #E31837; }
+  </style>
+</head>
+<body class="antialiased selection:bg-brand-red selection:text-white">
+
+  <!-- TOP UTILITY & BRAND BAR -->
+  <div class="bg-brand-dark text-white text-xs border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center space-x-4">
+        <span class="inline-flex items-center text-gray-300">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-red mr-1.5"></i>
+          Silpara, Kolkata, West Bengal, India
+        </span>
+        <span class="hidden md:inline-flex items-center text-brand-gold font-medium tracking-wider uppercase">
+          <i data-lucide="globe" class="w-3.5 h-3.5 mr-1.5"></i>
+          Beyond Boundaries. Beyond Borders.
+        </span>
+      </div>
+      <div class="flex items-center space-x-4">
+        <a href="mailto:info@elitecricketclubsilpara.example.com" class="hidden sm:inline-flex items-center text-gray-300 hover:text-white transition">
+          <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-red mr-1.5"></i>
+          <span id="topbar-email">info@elitecricketclubsilpara.example.com</span>
+        </a>
+        <button onclick="openWhatsAppChat('General Enquiry')" class="inline-flex items-center text-emerald-400 hover:text-emerald-300 font-medium transition">
+          <i data-lucide="message-circle" class="w-3.5 h-3.5 mr-1"></i>
+          WhatsApp Desk
+        </button>
+        <span class="text-white/20">|</span>
+        <button onclick="navigateTo('admin')" class="inline-flex items-center px-2.5 py-1 rounded bg-white/10 hover:bg-brand-red text-white font-medium transition">
+          <i data-lucide="shield-check" class="w-3.5 h-3.5 mr-1 text-brand-gold"></i>
+          Admin Portal
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY MAIN NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-brand-charcoal/95 backdrop-blur-md text-white shadow-xl border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Custom SVG Emblem + Brand Identity -->
+        <button onclick="navigateTo('home')" class="flex items-center space-x-3 text-left group focus:outline-none">
+          <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-brand-red to-brand-deep p-0.5 shadow-lg shadow-brand-red/30 group-hover:scale-105 transition">
+            <div class="w-full h-full bg-brand-dark rounded-[10px] flex items-center justify-center">
+              <svg viewBox="0 0 64 64" class="w-9 h-9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M32 4L54 12V30C54 44.5 44.5 54.5 32 60C19.5 54.5 10 44.5 10 30V12L32 4Z" fill="#C8102E" stroke="#C5A15B" stroke-width="2.5"/>
+                <path d="M32 10L48 16V29.5C48 40.5 41 48.2 32 52.8C23 48.2 16 40.5 16 29.5V16L32 10Z" fill="#151515"/>
+                <!-- Crossed Cricket Bats & Ball -->
+                <line x1="22" y1="42" x2="42" y2="20" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="42" y1="42" x2="22" y2="20" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="32" cy="23" r="4.5" fill="#E31837" stroke="#C5A15B" stroke-width="1.2"/>
+                <text x="32" y="45" text-anchor="middle" fill="#C5A15B" font-family="Montserrat" font-weight="800" font-size="8">ECC</text>
+              </svg>
+            </div>
+          </div>
+          <div>
+            <div class="font-heading font-extrabold text-base sm:text-lg tracking-tight leading-none text-white">
+              ELITE CRICKET CLUB
+            </div>
+            <div class="text-[11px] font-semibold tracking-[0.2em] text-brand-red uppercase mt-1">
+              SILPARA • KOLKATA
+            </div>
+          </div>
+        </button>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden xl:flex items-center space-x-1 text-[13px] font-medium" id="desktop-nav">
+          <button onclick="navigateTo('home')" data-nav="home" class="nav-link px-3 py-2 rounded-lg hover:text-brand-red transition">Home</button>
+          <button onclick="navigateTo('about')" data-nav="about" class="nav-link px-3 py-2 rounded-lg hover:text-brand-red transition">About Us</button>
+          <button onclick="navigateTo('tournaments')" data-nav="tournaments" class="nav-link px-3 py-2 rounded-lg hover:text-brand-red transition">Tournaments</button>
+          <button onclick="navigateTo('tours')" data-nav="tours" class="nav-link px-3 py-2 rounded-lg hover:text-brand-red transition">International Tours</button>
+          <button onclick="navigateTo('players')" data-nav="players" class="nav-link px-3 py-2 rounded-lg hover:text-brand-red transition">Players</button>
+          <button onclick="navigateTo('corporate')" data-nav="corporate" class="nav-link px-3 py-2 rounded-lg hover:text-brand-red transition">Corporate Cricket</button>
+          <button onclick="navigateTo('partnerships')" data-nav="partnerships" class="nav-link px-3 py-2 rounded-lg hover:text-brand-red transition">Partnerships</button>
+          <button onclick="navigateTo('gallery')" data-nav="gallery" class="nav-link px-3 py-2 rounded-lg hover:text-brand-red transition">Gallery</button>
+          <button onclick="navigateTo('news')" data-nav="news" class="nav-link px-3 py-2 rounded-lg hover:text-brand-red transition">News & Blog</button>
+          <button onclick="navigateTo('contact')" data-nav="contact" class="nav-link px-3 py-2 rounded-lg hover:text-brand-red transition">Contact Us</button>
+        </nav>
+
+        <!-- Primary CTA & Mobile Trigger -->
+        <div class="flex items-center space-x-3">
+          <button onclick="navigateTo('players')" class="hidden sm:inline-flex items-center px-5 py-2.5 rounded-lg bg-brand-red hover:bg-brand-accent text-white font-heading font-bold text-xs tracking-wider uppercase shadow-lg shadow-brand-red/30 transition transform hover:-translate-y-0.5">
+            Register Now
+          </button>
+          <button onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="xl:hidden p-2.5 rounded-lg bg-white/10 hover:bg-brand-red text-white transition">
+            <i data-lucide="menu" id="mobile-menu-icon" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="hidden xl:hidden bg-brand-dark border-t border-white/10 px-4 pt-3 pb-6 space-y-1">
+      <button onclick="navigateTo('home')" class="block w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium hover:bg-brand-red/20 hover:text-brand-red">Home</button>
+      <button onclick="navigateTo('about')" class="block w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium hover:bg-brand-red/20 hover:text-brand-red">About Us</button>
+      <button onclick="navigateTo('tournaments')" class="block w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium hover:bg-brand-red/20 hover:text-brand-red">Domestic Tournaments</button>
+      <button onclick="navigateTo('tours')" class="block w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium hover:bg-brand-red/20 hover:text-brand-red">International Tours</button>
+      <button onclick="navigateTo('players')" class="block w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium hover:bg-brand-red/20 hover:text-brand-red">Player Registration & Development</button>
+      <button onclick="navigateTo('corporate')" class="block w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium hover:bg-brand-red/20 hover:text-brand-red">Corporate Cricket</button>
+      <button onclick="navigateTo('partnerships')" class="block w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium hover:bg-brand-red/20 hover:text-brand-red">Club Partnerships & Sponsorships</button>
+      <button onclick="navigateTo('gallery')" class="block w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium hover:bg-brand-red/20 hover:text-brand-red">Gallery</button>
+      <button onclick="navigateTo('news')" class="block w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium hover:bg-brand-red/20 hover:text-brand-red">News & Blog</button>
+      <button onclick="navigateTo('contact')" class="block w-full text-left px-4 py-2.5 rounded-lg text-sm font-medium hover:bg-brand-red/20 hover:text-brand-red">Contact Us</button>
+      <div class="pt-3 px-2 flex gap-2">
+        <button onclick="navigateTo('players')" class="flex-1 py-3 rounded-lg bg-brand-red text-white font-heading font-bold text-xs uppercase tracking-wider text-center">
+          Register Now
+        </button>
+        <button onclick="navigateTo('admin')" class="px-4 py-3 rounded-lg bg-white/10 text-white font-semibold text-xs">
+          Admin CMS
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN APPLICATION VIEWPORT -->
+  <main id="app-viewport" class="min-h-screen"></main>
+
+  <!-- FOOTER -->
+  <footer class="bg-brand-dark text-gray-300 border-t-4 border-brand-red">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <!-- Brand Column -->
+        <div>
+          <div class="flex items-center space-x-3 mb-5">
+            <div class="w-10 h-10 rounded-lg bg-brand-red flex items-center justify-center text-white font-heading font-black text-base">
+              ECC
+            </div>
+            <div>
+              <div class="font-heading font-bold text-white text-base">ELITE CRICKET CLUB</div>
+              <div class="text-xs text-brand-red font-semibold tracking-widest uppercase">Silpara, Kolkata</div>
+            </div>
+          </div>
+          <p class="text-brand-gold font-heading font-bold text-xs tracking-wider uppercase mb-3">
+            "BEYOND BOUNDARIES. BEYOND BORDERS."
+          </p>
+          <p class="text-sm text-gray-400 leading-relaxed mb-5">
+            Connecting cricketing passion with global opportunities. A professionally structured sports platform bridging domestic Indian tournaments, international cricket tours, corporate engagements, and club partnerships.
+          </p>
+          <div class="flex space-x-3">
+            <button onclick="showToast('Official Instagram channel link placeholder ready for launch.', 'info')" class="w-9 h-9 rounded-lg bg-white/5 hover:bg-brand-red text-white flex items-center justify-center transition" aria-label="Instagram">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </button>
+            <button onclick="showToast('Official Facebook page link placeholder ready for launch.', 'info')" class="w-9 h-9 rounded-lg bg-white/5 hover:bg-brand-red text-white flex items-center justify-center transition" aria-label="Facebook">
+              <i data-lucide="facebook" class="w-4 h-4"></i>
+            </button>
+            <button onclick="showToast('Official YouTube channel link placeholder ready for launch.', 'info')" class="w-9 h-9 rounded-lg bg-white/5 hover:bg-brand-red text-white flex items-center justify-center transition" aria-label="YouTube">
+              <i data-lucide="youtube" class="w-4 h-4"></i>
+            </button>
+            <button onclick="showToast('Official LinkedIn page link placeholder ready for launch.', 'info')" class="w-9 h-9 rounded-lg bg-white/5 hover:bg-brand-red text-white flex items-center justify-center transition" aria-label="LinkedIn">
+              <i data-lucide="linkedin" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Quick Navigation -->
+        <div>
+          <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-5 flex items-center">
+            <span class="w-2 h-2 bg-brand-red rounded-full mr-2"></span>
+            Platform Navigation
+          </h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><button onclick="navigateTo('about')" class="hover:text-brand-red transition">About Elite Cricket Club</button></li>
+            <li><button onclick="navigateTo('tournaments')" class="hover:text-brand-red transition">Domestic Cricket Tournaments</button></li>
+            <li><button onclick="navigateTo('players')" class="hover:text-brand-red transition">Player Registration & Pathway</button></li>
+            <li><button onclick="navigateTo('corporate')" class="hover:text-brand-red transition">Corporate Cricket Events</button></li>
+            <li><button onclick="navigateTo('partnerships')" class="hover:text-brand-red transition">International Club Partnerships</button></li>
+            <li><button onclick="navigateTo('partnerships')" class="hover:text-brand-red transition">Sponsorship Opportunities</button></li>
+            <li><button onclick="navigateTo('news')" class="hover:text-brand-red transition">News, Updates & Cricket Blog</button></li>
+          </ul>
+        </div>
+
+        <!-- International Destinations -->
+        <div>
+          <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-5 flex items-center">
+            <span class="w-2 h-2 bg-brand-red rounded-full mr-2"></span>
+            International Tour Hubs
+          </h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><button onclick="navigateTo('tours', 'england')" class="hover:text-brand-red transition flex items-center"><i data-lucide="plane" class="w-3.5 h-3.5 mr-2 text-brand-red"></i>Cricket Tours to England</button></li>
+            <li><button onclick="navigateTo('tours', 'south-africa')" class="hover:text-brand-red transition flex items-center"><i data-lucide="plane" class="w-3.5 h-3.5 mr-2 text-brand-red"></i>Cricket Tours to South Africa</button></li>
+            <li><button onclick="navigateTo('tours', 'kenya')" class="hover:text-brand-red transition flex items-center"><i data-lucide="plane" class="w-3.5 h-3.5 mr-2 text-brand-red"></i>Cricket Tours to Kenya</button></li>
+            <li><button onclick="navigateTo('tours', 'dubai')" class="hover:text-brand-red transition flex items-center"><i data-lucide="plane" class="w-3.5 h-3.5 mr-2 text-brand-red"></i>Cricket Tours to Dubai (UAE)</button></li>
+            <li><button onclick="navigateTo('tours', 'australia')" class="hover:text-brand-red transition flex items-center"><i data-lucide="plane" class="w-3.5 h-3.5 mr-2 text-brand-red"></i>Cricket Tours to Australia</button></li>
+            <li><button onclick="navigateTo('tours', 'other')" class="hover:text-brand-red transition flex items-center"><i data-lucide="globe" class="w-3.5 h-3.5 mr-2 text-brand-gold"></i>Custom Global Destinations</button></li>
+          </ul>
+        </div>
+
+        <!-- Headquarters & Contact -->
+        <div>
+          <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-5 flex items-center">
+            <span class="w-2 h-2 bg-brand-red rounded-full mr-2"></span>
+            Headquarters
+          </h4>
+          <ul class="space-y-3 text-sm text-gray-400">
+            <li class="flex items-start">
+              <i data-lucide="map-pin" class="w-4 h-4 text-brand-red mr-2.5 mt-1 shrink-0"></i>
+              <span id="footer-address">Elite Cricket Club, Silpara, Kolkata, West Bengal, India</span>
+            </li>
+            <li class="flex items-center">
+              <i data-lucide="phone" class="w-4 h-4 text-brand-red mr-2.5 shrink-0"></i>
+              <span id="footer-phone">+91 [Official Contact Number Placeholder]</span>
+            </li>
+            <li class="flex items-center">
+              <i data-lucide="mail" class="w-4 h-4 text-brand-red mr-2.5 shrink-0"></i>
+              <span id="footer-email">info@elitecricketclubsilpara.example.com</span>
+            </li>
+          </ul>
+          <div class="mt-5 p-3.5 rounded-xl bg-white/5 border border-white/10">
+            <div class="flex items-center justify-between text-xs mb-1.5">
+              <span class="text-gray-400">Digital & SEO Readiness</span>
+              <span class="text-emerald-400 font-semibold">Active</span>
+            </div>
+            <button onclick="toggleMarketingDrawer()" class="text-xs text-brand-gold hover:underline flex items-center">
+              <i data-lucide="bar-chart-3" class="w-3.5 h-3.5 mr-1"></i>
+              View GA4, Pixel & Schema Status
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Legal & Compliance Bar -->
+      <div class="mt-12 pt-8 border-t border-white/10 flex flex-col lg:flex-row items-center justify-between gap-4 text-xs text-gray-400">
+        <div>
+          © <span id="current-year"></span> Elite Cricket Club, Silpara (Kolkata, India). All Rights Reserved.
+        </div>
+        <div class="flex flex-wrap justify-center gap-4">
+          <button onclick="openLegalModal('privacy')" class="hover:text-white transition">Privacy Policy</button>
+          <button onclick="openLegalModal('terms')" class="hover:text-white transition">Terms & Conditions</button>
+          <button onclick="openLegalModal('disclaimer')" class="hover:text-white transition">Website & Selection Disclaimer</button>
+          <button onclick="openLegalModal('cookies')" class="hover:text-white transition">Cookie Policy</button>
+          <button onclick="openLegalModal('refund')" class="hover:text-white transition">Cancellation & Refund Policy</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP & TRACKING WIDGETS -->
+  <div class="fixed bottom-5 right-5 z-40 flex flex-col items-end space-y-3">
+    <button onclick="toggleMarketingDrawer()" title="Analytics & Privacy Consent" class="w-11 h-11 rounded-full bg-brand-charcoal text-brand-gold border border-brand-gold/40 shadow-xl flex items-center justify-center hover:scale-105 transition">
+      <i data-lucide="shield-alert" class="w-5 h-5"></i>
+    </button>
+    <button onclick="openWhatsAppChat('Quick Website Enquiry')" class="group flex items-center bg-emerald-600 hover:bg-emerald-500 text-white px-4 py-3 rounded-full shadow-2xl transition transform hover:-translate-y-0.5">
+      <i data-lucide="message-circle" class="w-5 h-5 mr-2"></i>
+      <span class="text-xs font-heading font-bold tracking-wide">Chat on WhatsApp</span>
+    </button>
+  </div>
+
+  <!-- INTERACTIVE MODAL CONTAINER (Legal, Tournament Quick Register, Gallery Lightbox, Article Reader, Analytics Drawer) -->
+  <div id="global-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div id="global-modal-content" class="bg-white rounded-2xl max-w-2xl w-full shadow-2xl overflow-hidden border border-gray-200 my-8 fade-in"></div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast-container" class="fixed top-24 right-5 z-50 space-y-2 max-w-sm w-full pointer-events-none"></div>
+
+  <!-- JAVASCRIPT APPLICATION ENGINE -->
+  <script>
+    // =========================================================================
+    // 1. STATE MANAGEMENT & AUTHENTIC PLACEHOLDER DATA (NO FABRICATED RECORDS)
+    // =========================================================================
+    const APP_STATE = {
+      currentPage: 'home',
+      selectedTourId: 'england',
+      adminAuthenticated: false,
+      adminRole: 'Super Administrator',
+      utmSource: new URLSearchParams(window.location.search).get('utm_source') || 'Direct / Organic Search',
+      utmCampaign: new URLSearchParams(window.location.search).get('utm_campaign') || 'Brand_Discovery_Kolkata',
+      consentGiven: true,
+
+      contactInfo: {
+        clubName: 'Elite Cricket Club, Silpara',
+        address: 'Silpara, Kolkata, West Bengal, India',
+        phone: '+91 [Official Contact Number Placeholder]',
+        whatsapp: '919000000000',
+        email: 'info@elitecricketclubsilpara.example.com',
+        hours: 'Monday – Saturday: 9:30 AM – 7:00 PM IST'
+      },
+
+      tournaments: [
+        {
+          id: 't-101',
+          name: 'Silpara Inter-Club Invitational Trophy',
+          category: 'Invitational',
+          location: 'Kolkata, West Bengal, India',
+          format: 'T20 & 40-Over White Ball',
+          criteria: 'Registered Club Teams & Structured Squads (16+ Years)',
+          schedule: 'Proposed Window: Upcoming Domestic Season (Dates to be announced)',
+          deadline: 'Open for Club Expressions of Interest',
+          fee: 'Applicable Team Entry Fee (Shared upon official prospectus)',
+          prize: '[Prize structure & trophies to be confirmed prior to fixture release]',
+          status: 'Registrations Open'
+        },
+        {
+          id: 't-102',
+          name: 'Bengal Red-Ball Challenger League',
+          category: 'League',
+          location: 'Kolkata & Surrounding Turf Grounds, WB',
+          format: 'One-Day 45-Over Format',
+          criteria: 'Competitive Amateur & Club-Level Cricketers',
+          schedule: 'Proposed Window: Weekend League Series',
+          deadline: 'Squad Nominations Open',
+          fee: 'Applicable Participation Fee (Details upon enquiry)',
+          prize: '[Official awards & recognition details to be confirmed]',
+          status: 'Upcoming'
+        },
+        {
+          id: 't-103',
+          name: 'Kolkata Corporate Champions Cup',
+          category: 'Corporate',
+          location: 'Kolkata, West Bengal, India',
+          format: 'T20 Floodlit / Day-Night Corporate Format',
+          criteria: 'Corporate Organisations, PSU & Business Houses',
+          schedule: 'Proposed Window: Quarterly Corporate Calendar',
+          deadline: 'Corporate Team Bookings Open',
+          fee: 'Corporate Team Package (Customised upon proposal)',
+          prize: '[Championship Trophy & Corporate Honours to be announced]',
+          status: 'Registrations Open'
+        },
+        {
+          id: 't-104',
+          name: 'East India Knockout Cricket Challenge',
+          category: 'Knockout',
+          location: 'West Bengal, India',
+          format: 'T20 Knockout Series',
+          criteria: 'Open to Invited Regional Clubs & Academies',
+          schedule: 'Proposed Window: Post-Monsoon Fixture Window',
+          deadline: 'Expression of Interest Open',
+          fee: 'Applicable Entry Fee (Confirmed in official circular)',
+          prize: '[To be confirmed]',
+          status: 'Planning Phase'
+        },
+        {
+          id: 't-105',
+          name: 'Inter-State Bilateral Club Series',
+          category: 'Bilateral',
+          location: 'Kolkata / Visiting Host Cities across India',
+          format: 'Multi-Format (T20 & 40-Over Bilateral Matches)',
+          criteria: 'Partner Cricket Clubs & Touring Squads',
+          schedule: 'Scheduled Mutually with Partner Clubs',
+          deadline: 'Rolling Club Partnership Applications',
+          fee: 'Shared Match & Hosting Cost Structure',
+          prize: 'Bilateral Series Shield (Details confirmed per series)',
+          status: 'Open for Clubs'
+        }
+      ],
+
+      tours: [
+        {
+          id: 'england',
+          country: 'England',
+          region: 'United Kingdom',
+          status: 'Proposed Tour',
+          heroImg: 'https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1400&q=80',
+          tagline: 'Experience English Turf Conditions & Historic Club Cricket Culture',
+          overview: 'A structured overseas cricket tour programme designed to give Indian players and club squads competitive exposure against established UK county-region and league cricket clubs in English playing conditions.',
+          proposedDates: 'Proposed Window: UK Summer Cricket Season (May – August, dates subject to squad confirmation)',
+          matchCount: '5 to 7 Competitive & Friendly Matches',
+          formats: '40-Over Limited Overs & T20 Matches',
+          scheduleOutline: 'Day 1-2: Arrival & Net Practice | Day 3-11: Inter-Club Fixtures & Local Club Interaction | Day 12: Rest/Cultural Visit & Departure',
+          clubInteraction: 'Friendly bilateral fixtures, post-match pavilion networking, and exchange sessions with host English cricket clubs.',
+          accommodation: 'Twin/Triple-sharing hotel or serviced apartment accommodation with daily breakfast and local ground transfers (finalised per tour circular).',
+          estimatedPackage: 'Indicative custom tour quotation provided upon registration & squad finalisation (excludes personal visa fees unless specified).',
+          eligibility: 'Open to amateur, club-level, and experienced cricketers aged 18+ with valid passport and fitness clearance.',
+          registrationProcess: '1. Submit Tour Expression of Interest -> 2. Squad Assessment & Briefing -> 3. Documentation & Visa Guidance -> 4. Final Confirmation.',
+          faqs: [
+            { q: 'Is this tour confirmed or currently proposed?', a: 'This tour is currently listed as a Proposed Tour. Final departure dates are locked once minimum squad strength and host club fixtures are formally signed off.' },
+            { q: 'Does participation guarantee county or professional selection?', a: 'No. International tours provide competitive match exposure and cultural exchange only, and do not guarantee professional contracts or selection.' }
+          ]
+        },
+        {
+          id: 'south-africa',
+          country: 'South Africa',
+          region: 'Southern Africa',
+          status: 'Proposed Tour',
+          heroImg: 'https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1400&q=80',
+          tagline: 'Test Your Technique on True Bounce & Pace-Friendly Wickets',
+          overview: 'Designed for ambitious cricketers looking to adapt their batting and bowling skills on true-bouncing South African wickets against competitive local club sides.',
+          proposedDates: 'Proposed Window: October – March (Southern Hemisphere Cricket Season)',
+          matchCount: '5 to 6 Matches (Red & White Ball)',
+          formats: '50-Over / 40-Over & T20 Formats',
+          scheduleOutline: '10 to 12 Days structured itinerary combining turf practice, bilateral club fixtures, and high-performance match reviews.',
+          clubInteraction: 'Competitive fixtures with regional South African clubs and club-to-club hospitality exchanges.',
+          accommodation: '3/4-Star team hotel accommodation, match-day refreshments, and team coach transfers.',
+          estimatedPackage: 'Shared upon official tour brochure release based on group size and airfare brackets.',
+          eligibility: 'Club-level and aspiring cricketers (18+ years; U-19 squads subject to guardian/academy approval).',
+          registrationProcess: 'Submit online tour enquiry -> Receive detailed tour dossier -> Complete registration & travel documentation.',
+          faqs: [
+            { q: 'What kind of pitches will players experience?', a: 'Matches are planned on turf wickets offering genuine pace and bounce, ideal for technical skill development.' },
+            { q: 'How are travel and visas handled?', a: 'Elite Cricket Club coordinates itinerary planning and provides official invitation letters for visa processing.' }
+          ]
+        },
+        {
+          id: 'kenya',
+          country: 'Kenya',
+          region: 'East Africa',
+          status: 'Proposed Tour',
+          heroImg: 'https://images.unsplash.com/photo-1589802829985-817e51171b92?auto=format&fit=crop&w=1400&q=80',
+          tagline: 'Competitive East African Club Series & High-Altitude Cricket',
+          overview: 'An accessible, high-value international tour opportunity connecting Indian cricketers with vibrant Kenyan cricket clubs in Nairobi and surrounding cricketing hubs.',
+          proposedDates: 'Proposed Window: January – March / August – October',
+          matchCount: '5 Competitive Matches',
+          formats: 'T20 & 40-Over White-Ball Matches',
+          scheduleOutline: '8 to 10 Days itinerary featuring acclimatisation nets, 5 bilateral fixtures, and community cricket engagement.',
+          clubInteraction: 'Bilateral matches against established Nairobi club teams and joint sporting fellowship events.',
+          accommodation: 'Comfortable team hotel stay, airport transfers, and dedicated match-day logistics.',
+          estimatedPackage: 'Cost-effective international tour bracket; exact tariff issued upon batch announcement.',
+          eligibility: 'Amateur, club, and corporate cricketers seeking first-time or recurring overseas match experience.',
+          registrationProcess: 'Register interest online -> Attend virtual orientation -> Confirm squad slot.',
+          faqs: [
+            { q: 'Is Kenya suitable for amateur and emerging players?', a: 'Yes, Kenya offers an ideal balance of competitive club cricket, welcoming hospitality, and accessible travel logistics.' }
+          ]
+        },
+        {
+          id: 'dubai',
+          country: 'Dubai (UAE)',
+          region: 'Middle East',
+          status: 'Proposed Tour',
+          heroImg: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1400&q=80',
+          tagline: 'Floodlit T20 & Day-Night Cricket in World-Class UAE Facilities',
+          overview: 'Short-duration, high-intensity international cricket tours to Dubai and Sharjah featuring day-night matches under floodlights against UAE corporate and club teams.',
+          proposedDates: 'Proposed Window: October – April (Prime UAE Cricket Season)',
+          matchCount: '4 to 5 Matches (Including Floodlit Games)',
+          formats: 'T20 & 30-Over White-Ball Cricket',
+          scheduleOutline: '6 to 7 Days compact tour ideal for working professionals, corporate squads, and competitive club players.',
+          clubInteraction: 'Matches against Dubai-based clubs and expat corporate cricket teams.',
+          accommodation: 'City hotel accommodation in Dubai with AC coach transfers to cricket ovals.',
+          estimatedPackage: 'Tailored short-haul international tour package; pricing confirmed upon squad registration.',
+          eligibility: 'Open to individual registered players, club squads, and corporate teams.',
+          registrationProcess: 'Online expression of interest -> Squad grouping -> Travel & UAE visa coordination.',
+          faqs: [
+            { q: 'Can corporate teams book a customised Dubai tour?', a: 'Yes! Elite Cricket Club organises dedicated corporate cricket tours to Dubai alongside individual player batches.' }
+          ]
+        },
+        {
+          id: 'australia',
+          country: 'Australia',
+          region: 'Oceania',
+          status: 'Proposed Tour',
+          heroImg: 'https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=1400&q=80',
+          tagline: 'Elite Southern Hemisphere Club Cricket & High-Tempo Competition',
+          overview: 'An aspirational overseas cricket tour initiative focused on exposing dedicated Indian cricketers to Australian club cricket standards, fitness culture, and competitive turf conditions.',
+          proposedDates: 'Proposed Window: November – February (Australian Summer)',
+          matchCount: '5 to 6 Matches',
+          formats: '40-Over & T20 Formats',
+          scheduleOutline: '12 to 14 Days comprehensive overseas programme including training sessions and multi-club fixtures.',
+          clubInteraction: 'Structured matches with suburban/regional Australian clubs and knowledge-sharing sessions.',
+          accommodation: 'Group hotel/apartment accommodation and local transport arranged per final tour circular.',
+          estimatedPackage: 'Premium long-haul tour structure; detailed cost breakdown provided to shortlisted applicants.',
+          eligibility: 'Experienced club players and committed amateurs meeting fitness and travel documentation requirements.',
+          registrationProcess: 'Early Expression of Interest -> Pre-tour briefing -> Visa & itinerary confirmation.',
+          faqs: [
+            { q: 'How far in advance should players apply for Australia?', a: 'We recommend submitting expressions of interest at least 4 to 6 months ahead of the proposed window to allow smooth visa and fixture planning.' }
+          ]
+        },
+        {
+          id: 'other',
+          country: 'Other International Destinations',
+          region: 'Global Network (Sri Lanka, Nepal, Malaysia, Oman & More)',
+          status: 'Custom / On-Demand',
+          heroImg: 'https://images.unsplash.com/photo-1529253355930-ddbe423a2ac7?auto=format&fit=crop&w=1400&q=80',
+          tagline: 'Bespoke Overseas Cricket Tours for Clubs, Academies & Corporates',
+          overview: 'Beyond our primary international destinations, Elite Cricket Club collaborates with partner clubs across South Asia, Southeast Asia, and the Gulf to organise customised bilateral tours.',
+          proposedDates: 'Year-Round (Scheduled based on Host Season & Club Request)',
+          matchCount: '3 to 6 Customised Matches',
+          formats: 'T20, One-Day & Multi-Day Friendly Formats',
+          scheduleOutline: 'Custom-built around team budgets, academic calendars, or corporate schedules.',
+          clubInteraction: 'Direct bilateral club hosting and reciprocal visit opportunities.',
+          accommodation: 'Flexible tiered hotel and transport packages tailored to squad preferences.',
+          estimatedPackage: 'Custom quote prepared within 5 business days of group enquiry.',
+          eligibility: 'Clubs, institutions, corporate teams, and player groups (minimum 13-15 members for custom tours).',
+          registrationProcess: 'Submit custom tour proposal -> Consultation with ECC Tour Desk -> Itinerary & fixture confirmation.',
+          faqs: [
+            { q: 'Can our existing local club partner with ECC to travel abroad?', a: 'Absolutely. We provide end-to-end overseas fixture arrangement, ground bookings, and logistics for visiting Indian clubs.' }
+          ]
+        }
+      ],
+
+      gallery: [
+        { id: 1, title: 'Floodlit Stadium Match Atmosphere', category: 'Match Highlights', location: 'Kolkata, India', img: 'https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=900&q=80' },
+        { id: 2, title: 'Red-Ball Turf Preparation & Practice', category: 'Player Performances', location: 'Silpara Training Hub', img: 'https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=900&q=80' },
+        { id: 3, title: 'International Tour Venue Showcase — UK', category: 'International Tours', location: 'England (Proposed Destination)', img: 'https://images.unsplash.com/photo-1589802829985-817e51171b92?auto=format&fit=crop&w=900&q=80' },
+        { id: 4, title: 'Corporate Cricket Evening League', category: 'Corporate Cricket', location: 'Kolkata, West Bengal', img: 'https://images.unsplash.com/photo-1562077772-3bd90403f7f0?auto=format&fit=crop&w=900&q=80' },
+        { id: 5, title: 'Inter-Club Tournament Opening Day', category: 'Cricket Tournaments', location: 'Kolkata, India', img: 'https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?auto=format&fit=crop&w=900&q=80' },
+        { id: 6, title: 'Squad Huddle & Team Strategy', category: 'Team Photographs', location: 'Elite Cricket Club, Silpara', img: 'https://images.unsplash.com/photo-1593341646782-e0b495cff86d?auto=format&fit=crop&w=900&q=80' },
+        { id: 7, title: 'Championship Trophy Presentation', category: 'Award Ceremonies', location: 'Tournament Presentation Desk', img: 'https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=900&q=80' },
+        { id: 8, title: 'Dubai Day-Night Cricketing Arena', category: 'International Tours', location: 'Dubai, UAE (Proposed Destination)', img: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80' }
+      ],
+
+      news: [
+        {
+          id: 'n-1',
+          title: 'Elite Cricket Club, Silpara Launches Digital Player Registration & Global Pathway Portal',
+          category: 'Club News',
+          date: 'Official Announcement',
+          author: 'ECC Communications Desk',
+          image: 'https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1000&q=80',
+          summary: 'Headquartered in Silpara, Kolkata, Elite Cricket Club introduces a structured platform connecting domestic club cricketers with competitive Indian tournaments and proposed overseas tours.',
+          content: 'Elite Cricket Club, Silpara has unveiled its digital platform built under the guiding vision: "Beyond Boundaries. Beyond Borders." Designed to bridge the gap between grassroots talent and structured competitive opportunities, the platform enables aspiring, amateur, and experienced cricketers to register their playing profiles, express interest in upcoming domestic tournaments across Kolkata and India, and apply for proposed international cricket tours to England, South Africa, Kenya, Dubai (UAE), and Australia.'
+        },
+        {
+          id: 'n-2',
+          title: 'Preparing for Overseas Turf Conditions: Key Technical Adjustments for Indian Cricketers',
+          category: 'Cricket Skills and Training',
+          date: 'Technical Guide',
+          author: 'ECC Cricket Development Wing',
+          image: 'https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80',
+          summary: 'Adapting from subcontinental pitches to seam-friendly wickets in England or bouncy tracks in South Africa and Australia requires disciplined footwork and length control.',
+          content: 'Playing international club cricket outside India challenges every facet of a cricketer’s game. Batters must master playing late under the eyes against lateral seam movement, while bowlers need to adjust their natural lengths to exploit steeper bounce. Elite Cricket Club’s proposed international tour itineraries incorporate dedicated acclimatisation net sessions prior to competitive fixtures so players can adapt with confidence.'
+        },
+        {
+          id: 'n-3',
+          title: 'How Corporate Cricket Tournaments Strengthen Workplace Leadership & Team Cohesion',
+          category: 'Corporate Cricket',
+          date: 'Corporate Insights',
+          author: 'ECC Corporate Events Division',
+          image: 'https://images.unsplash.com/photo-1562077772-3bd90403f7f0?auto=format&fit=crop&w=1000&q=80',
+          summary: 'Organised inter-company cricket leagues offer organisations in Kolkata and across India an impactful avenue for employee engagement and cross-departmental bonding.',
+          content: 'Beyond recreation, structured corporate cricket fosters real-time communication, tactical decision-making under pressure, and camaraderie across organisational hierarchies. Elite Cricket Club delivers turnkey corporate tournaments, weekend leagues, and customised employee engagement days complete with umpiring, scoring, team kits, and presentation ceremonies.'
+        },
+        {
+          id: 'n-4',
+          title: 'Expression of Interest Open for Proposed International Club Tours (2026–2027 Cycle)',
+          category: 'International Cricket Tours',
+          date: 'Tour Desk Update',
+          author: 'ECC International Tour Desk',
+          image: 'https://images.unsplash.com/photo-1589802829985-817e51171b92?auto=format&fit=crop&w=1000&q=80',
+          summary: 'Players and partner clubs can now register early interest for proposed bilateral tour cohorts to England, South Africa, Kenya, Dubai, and Australia.',
+          content: 'Our International Tour Desk is currently compiling player and club expressions of interest for upcoming seasonal windows. Early registration allows our team to group squads by skill level and format preference, coordinate host club match schedules, and provide timely travel and documentation guidance.'
+        }
+      ],
+
+      // Captured Submissions (Pre-populated with clear sample entries for CMS demonstration + live appends)
+      submissions: [
+        {
+          id: 'SUB-1001',
+          type: 'Player Registration',
+          name: '[Sample Entry — Awaiting Live Submissions]',
+          email: 'sample.player@example.com',
+          phone: '+91 98000 00000',
+          detail: 'All-Rounder | Right-Hand Bat | Preferred Tour: England',
+          source: 'Direct / Organic Search',
+          date: 'System Ready',
+          status: 'Verified Demo'
+        }
+      ]
+    };
+
+    // =========================================================================
+    // 2. CORE ROUTING & NAVIGATION ENGINE
+    // =========================================================================
+    window.navigateTo = function(page, subParam = null) {
+      APP_STATE.currentPage = page;
+      if (subParam && page === 'tours') {
+        APP_STATE.selectedTourId = subParam;
+      }
+
+      // Close mobile drawer if open
+      const drawer = document.getElementById('mobile-drawer');
+      if (drawer && !drawer.classList.contains('hidden')) {
+        drawer.classList.add('hidden');
+      }
+
+      // Highlight active desktop nav link
+      document.querySelectorAll('.nav-link').forEach(btn => {
+        if (btn.dataset.nav === page) {
+          btn.classList.add('bg-brand-red', 'text-white');
+        } else {
+          btn.classList.remove('bg-brand-red', 'text-white');
+        }
+      });
+
+      const viewport = document.getElementById('app-viewport');
+      viewport.innerHTML = '';
+
+      switch (page) {
+        case 'home': viewport.innerHTML = renderHomePage(); break;
+        case 'about': viewport.innerHTML = renderAboutPage(); break;
+        case 'tournaments': viewport.innerHTML = renderTournamentsPage(); break;
+        case 'tours': viewport.innerHTML = renderToursPage(); break;
+        case 'players': viewport.innerHTML = renderPlayersPage(); break;
+        case 'corporate': viewport.innerHTML = renderCorporatePage(); break;
+        case 'partnerships': viewport.innerHTML = renderPartnershipsPage(); break;
+        case 'gallery': viewport.innerHTML = renderGalleryPage(); break;
+        case 'news': viewport.innerHTML = renderNewsPage(); break;
+        case 'contact': viewport.innerHTML = renderContactPage(); break;
+        case 'admin': viewport.innerHTML = renderAdminPage(); break;
+        default: viewport.innerHTML = renderHomePage();
+      }
+
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+
+    window.toggleMobileMenu = function() {
+      const drawer = document.getElementById('mobile-drawer');
+      drawer.classList.toggle('hidden');
+    };
+
+    // =========================================================================
+    // 3. PAGE RENDERERS (ALL 11 PAGES & DESTINATION LANDING VIEWS)
+    // =========================================================================
+    function renderHomePage() {
+      return `
+        <div class="fade-in">
+          <!-- HERO SECTION -->
+          <section class="relative min-h-[82vh] flex items-center bg-brand-dark text-white overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1800&q=80"
+                 alt="Professional Cricket Stadium"
+                 class="absolute inset-0 w-full h-full object-cover opacity-55" />
+            <div class="absolute inset-0 hero-gradient"></div>
+
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 w-full">
+              <div class="max-w-3xl">
+                <div class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-brand-red/25 border border-brand-red text-brand-gold font-heading font-bold text-xs tracking-widest uppercase mb-6">
+                  <span class="w-2 h-2 rounded-full bg-brand-red mr-2 animate-pulse"></span>
+                  Beyond Boundaries. Beyond Borders.
+                </div>
+
+                <h1 class="font-heading font-black text-4xl sm:text-5xl lg:text-6xl leading-[1.08] tracking-tight mb-6">
+                  Where Cricketing Dreams Meet <span class="text-brand-red">Global Opportunities.</span>
+                </h1>
+
+                <p class="text-base sm:text-lg text-gray-200 leading-relaxed mb-8 max-w-2xl">
+                  From competitive domestic tournaments to international cricket tours, Elite Cricket Club connects players and cricket communities across borders.
+                </p>
+
+                <div class="flex flex-wrap gap-4">
+                  <button onclick="navigateTo('tours')" class="px-7 py-4 rounded-xl bg-brand-red hover:bg-brand-accent text-white font-heading font-bold text-xs sm:text-sm uppercase tracking-wider shadow-xl shadow-brand-red/40 transition transform hover:-translate-y-0.5 flex items-center">
+                    Explore Opportunities
+                    <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                  </button>
+                  <button onclick="navigateTo('players')" class="px-7 py-4 rounded-xl bg-white/10 hover:bg-white hover:text-brand-charcoal border border-white/30 text-white font-heading font-bold text-xs sm:text-sm uppercase tracking-wider backdrop-blur-sm transition">
+                    Register Now
+                  </button>
+                </div>
+
+                <div class="mt-12 pt-8 border-t border-white/15 grid grid-cols-2 sm:grid-cols-4 gap-6 text-xs">
+                  <div>
+                    <div class="text-brand-gold font-heading font-extrabold text-lg">SILPARA, KOLKATA</div>
+                    <div class="text-gray-400 mt-0.5">Headquarters & Operations</div>
+                  </div>
+                  <div>
+                    <div class="text-white font-heading font-extrabold text-lg">5+ NATIONS</div>
+                    <div class="text-gray-400 mt-0.5">UK, SA, Kenya, UAE, AUS</div>
+                  </div>
+                  <div>
+                    <div class="text-white font-heading font-extrabold text-lg">MULTI-FORMAT</div>
+                    <div class="text-gray-400 mt-0.5">T20, One-Day & Bilateral</div>
+                  </div>
+                  <div>
+                    <div class="text-white font-heading font-extrabold text-lg">ALL LEVELS</div>
+                    <div class="text-gray-400 mt-0.5">Clubs, Players & Corporates</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- 1. ABOUT ELITE CRICKET CLUB -->
+          <section class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-6">
+                  <div class="text-brand-red font-heading font-bold text-xs tracking-widest uppercase mb-2">About Elite Cricket Club</div>
+                  <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-brand-charcoal mb-5">
+                    Connecting Cricketing Passion with Global Opportunities.
+                  </h2>
+                  <p class="text-gray-600 leading-relaxed mb-4">
+                    Headquartered in <strong>Silpara, Kolkata, West Bengal, India</strong>, Elite Cricket Club is a professionally managed cricket organisation established to create structured competitive pathways for players, cricket clubs, and corporate institutions.
+                  </p>
+                  <p class="text-gray-600 leading-relaxed mb-6">
+                    Whether organising competitive inter-club tournaments across India, facilitating proposed overseas tours to England, South Africa, Kenya, Dubai, and Australia, or hosting corporate leagues, we operate with institutional discipline and transparency.
+                  </p>
+                  <div class="flex flex-wrap gap-3">
+                    <button onclick="navigateTo('about')" class="px-6 py-3 rounded-xl bg-brand-charcoal hover:bg-brand-red text-white font-heading font-bold text-xs uppercase tracking-wider transition">
+                      Read Our Vision & Mission
+                    </button>
+                    <button onclick="navigateTo('partnerships')" class="px-6 py-3 rounded-xl border border-gray-300 hover:border-brand-red text-brand-charcoal font-heading font-bold text-xs uppercase tracking-wider transition">
+                      Club Partnerships
+                    </button>
+                  </div>
+                </div>
+                <div class="lg:col-span-6">
+                  <div class="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-brand-light">
+                    <img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1000&q=80" alt="Elite Cricket Club Match Action" class="w-full h-80 sm:h-96 object-cover" />
+                    <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/90 via-black/60 to-transparent p-6 text-white">
+                      <span class="px-2.5 py-1 rounded bg-brand-red text-[11px] font-heading font-bold uppercase">Kolkata HQ • Global Reach</span>
+                      <p class="font-heading font-bold text-lg mt-2">Structured Tournaments, Bilateral Tours & Player Exposure</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- 2. OUR CRICKETING OPPORTUNITIES (6 CORE PILLARS) -->
+          <section class="py-20 bg-brand-light">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-brand-red font-heading font-bold text-xs tracking-widest uppercase">Our Ecosystem</span>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-brand-charcoal mt-2">Our Cricketing Opportunities</h2>
+                <p class="text-sm text-gray-600 mt-3">Six dedicated divisions designed to serve players, clubs, corporates, and commercial partners.</p>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                ${[
+                  { icon: 'trophy', title: 'Domestic Cricket Tournaments', desc: 'Inter-club invitational trophies, weekend leagues, knockout competitions, and bilateral series across Kolkata and India.', page: 'tournaments' },
+                  { icon: 'plane', title: 'International Cricket Tours', desc: 'Proposed overseas tour cohorts to England, South Africa, Kenya, Dubai (UAE), and Australia with club fixtures.', page: 'tours' },
+                  { icon: 'user-check', title: 'Player Development & Exposure', desc: 'Digital registration and match-play avenues for aspiring, amateur, struggling, and experienced cricketers.', page: 'players' },
+                  { icon: 'briefcase', title: 'Corporate Cricket', desc: 'Turnkey inter-company tournaments, corporate leagues, and employee team-building cricket experiences.', page: 'corporate' },
+                  { icon: 'handshake', title: 'International Club Partnerships', desc: 'Bilateral match hosting, club exchange initiatives, and joint tournament collaborations with Indian & overseas clubs.', page: 'partnerships' },
+                  { icon: 'award', title: 'Sponsorship & Brand Alliances', desc: 'Strategic visibility opportunities for sports brands, equipment makers, travel partners, and corporate sponsors.', page: 'partnerships' }
+                ].map(item => `
+                  <div class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl border border-gray-100 hover:border-brand-red/40 transition group flex flex-col justify-between">
+                    <div>
+                      <div class="w-12 h-12 rounded-xl bg-brand-red/10 text-brand-red group-hover:bg-brand-red group-hover:text-white flex items-center justify-center mb-5 transition">
+                        <i data-lucide="${item.icon}" class="w-6 h-6"></i>
+                      </div>
+                      <h3 class="font-heading font-bold text-lg text-brand-charcoal mb-2.5">${item.title}</h3>
+                      <p class="text-sm text-gray-600 leading-relaxed mb-6">${item.desc}</p>
+                    </div>
+                    <button onclick="navigateTo('${item.page}')" class="inline-flex items-center text-xs font-heading font-bold uppercase tracking-wider text-brand-red group-hover:translate-x-1 transition">
+                      Explore Division <i data-lucide="chevron-right" class="w-4 h-4 ml-1"></i>
+                    </button>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+
+          <!-- 3. DOMESTIC TOURNAMENTS PREVIEW -->
+          <section class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4">
+                <div>
+                  <span class="text-brand-red font-heading font-bold text-xs tracking-widest uppercase">India Circuit</span>
+                  <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-brand-charcoal mt-1">Domestic Cricket Tournaments</h2>
+                </div>
+                <button onclick="navigateTo('tournaments')" class="px-5 py-2.5 rounded-xl bg-brand-charcoal hover:bg-brand-red text-white font-heading font-bold text-xs uppercase tracking-wider transition">
+                  View All Tournaments
+                </button>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                ${APP_STATE.tournaments.slice(0, 3).map(t => `
+                  <div class="rounded-2xl border border-gray-200 p-6 hover:border-brand-red transition flex flex-col justify-between bg-white shadow-sm">
+                    <div>
+                      <div class="flex items-center justify-between mb-3">
+                        <span class="px-2.5 py-1 rounded-md bg-brand-red/10 text-brand-red font-heading font-bold text-[11px] uppercase">${t.category}</span>
+                        <span class="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full">${t.status}</span>
+                      </div>
+                      <h3 class="font-heading font-bold text-lg text-brand-charcoal mb-2">${t.name}</h3>
+                      <p class="text-xs text-gray-500 flex items-center mb-2"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-red mr-1.5"></i>${t.location}</p>
+                      <p class="text-xs text-gray-500 flex items-center mb-4"><i data-lucide="clock" class="w-3.5 h-3.5 text-brand-red mr-1.5"></i>${t.format}</p>
+                    </div>
+                    <button onclick="openTournamentModal('${t.id}')" class="w-full py-2.5 rounded-xl bg-brand-red hover:bg-brand-deep text-white font-heading font-bold text-xs uppercase tracking-wider transition">
+                      Enquire / Register Team
+                    </button>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+
+          <!-- 4. INTERNATIONAL CRICKET TOURS SHOWCASE -->
+          <section class="py-20 bg-brand-charcoal text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                  <span class="text-brand-gold font-heading font-bold text-xs tracking-widest uppercase">Global Exposure</span>
+                  <h2 class="font-heading font-extrabold text-3xl sm:text-4xl mt-1">International Cricket Tours</h2>
+                  <p class="text-sm text-gray-400 mt-2 max-w-2xl">Explore proposed overseas tour destinations for individual registered players, club squads, and corporate teams.</p>
+                </div>
+                <button onclick="navigateTo('tours')" class="px-5 py-3 rounded-xl bg-brand-red hover:bg-brand-accent text-white font-heading font-bold text-xs uppercase tracking-wider transition">
+                  Compare All Destinations
+                </button>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                ${APP_STATE.tours.map(tour => `
+                  <div onclick="navigateTo('tours', '${tour.id}')" class="cursor-pointer group rounded-2xl overflow-hidden bg-brand-dark border border-white/10 hover:border-brand-red transition">
+                    <div class="relative h-48 overflow-hidden">
+                      <img src="${tour.heroImg}" alt="Cricket Tour to ${tour.country}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+                      <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-transparent to-black/30"></div>
+                      <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-brand-gold text-brand-dark font-heading font-bold text-[10px] uppercase">
+                        ${tour.status}
+                      </span>
+                    </div>
+                    <div class="p-6">
+                      <div class="text-xs text-brand-red font-bold uppercase tracking-wider">${tour.region}</div>
+                      <h3 class="font-heading font-extrabold text-xl text-white mt-1 mb-2">${tour.country}</h3>
+                      <p class="text-xs text-gray-400 line-clamp-2 mb-4">${tour.tagline}</p>
+                      <span class="inline-flex items-center text-xs font-heading font-bold text-brand-gold uppercase">
+                        View Tour Itinerary & FAQ <i data-lucide="arrow-right" class="w-3.5 h-3.5 ml-1.5"></i>
+                      </span>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+
+          <!-- 5. PLAYER DEVELOPMENT & TRANSPARENCY BANNER -->
+          <section class="py-16 red-gradient text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between gap-8">
+              <div class="max-w-2xl">
+                <span class="px-3 py-1 rounded-full bg-black/30 text-brand-gold font-heading font-bold text-xs uppercase">Open Player Pathway</span>
+                <h2 class="font-heading font-extrabold text-3xl mt-3 mb-3">Ready to Showcase Your Cricketing Potential?</h2>
+                <p class="text-sm text-white/90 leading-relaxed">
+                  Aspiring, amateur, struggling, and experienced cricketers can build their digital player profile for domestic tournaments and overseas tour selection pools. <em>Note: Registration provides competitive match exposure and does not guarantee professional contracts or state/national selection.</em>
+                </p>
+              </div>
+              <button onclick="navigateTo('players')" class="px-8 py-4 rounded-xl bg-white text-brand-red hover:bg-brand-dark hover:text-white font-heading font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-xl transition shrink-0">
+                Create Player Profile
+              </button>
+            </div>
+          </section>
+
+          <!-- 6. WHY CHOOSE ECC & QUICK ENQUIRY -->
+          <section class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12">
+              <div class="lg:col-span-6">
+                <span class="text-brand-red font-heading font-bold text-xs tracking-widest uppercase">Why Choose Us</span>
+                <h2 class="font-heading font-extrabold text-3xl text-brand-charcoal mt-1 mb-6">Built on Integrity, Structure & Global Vision</h2>
+                <div class="space-y-4">
+                  ${[
+                    { title: 'Structured Match Exposure', desc: 'Organised tournament formats with clear eligibility, rules, and schedules.' },
+                    { title: 'Transparent Tour Communication', desc: 'Clear distinction between proposed tour windows and confirmed tour departures.' },
+                    { title: 'Inclusive Player Opportunities', desc: 'Welcoming passionate amateur, club-level, and experienced cricketers without bias.' },
+                    { title: 'Turnkey Corporate & Club Operations', desc: 'Dedicated coordination desk in Silpara, Kolkata for clubs, sponsors, and corporates.' }
+                  ].map(point => `
+                    <div class="flex items-start p-4 rounded-xl bg-brand-light">
+                      <div class="w-8 h-8 rounded-lg bg-brand-red text-white flex items-center justify-center shrink-0 mr-3.5 mt-0.5">
+                        <i data-lucide="check" class="w-4 h-4"></i>
+                      </div>
+                      <div>
+                        <h4 class="font-heading font-bold text-sm text-brand-charcoal">${point.title}</h4>
+                        <p class="text-xs text-gray-600 mt-1">${point.desc}</p>
+                      </div>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+
+              <div class="lg:col-span-6">
+                <div class="bg-brand-charcoal text-white rounded-2xl p-8 shadow-2xl border-t-4 border-brand-red">
+                  <h3 class="font-heading font-extrabold text-2xl mb-2">Direct Club & Tour Enquiry</h3>
+                  <p class="text-xs text-gray-400 mb-6">Connect directly with our Silpara, Kolkata operations desk.</p>
+                  <form onsubmit="handleFormSubmit(event, 'Home Quick Enquiry')" class="space-y-4">
+                    <input type="text" name="name" required placeholder="Full Name / Organisation *" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white placeholder-gray-400 text-sm focus:outline-none focus:border-brand-red" />
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <input type="tel" name="phone" required placeholder="Phone / WhatsApp *" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white placeholder-gray-400 text-sm focus:outline-none focus:border-brand-red" />
+                      <input type="email" name="email" required placeholder="Email Address *" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white placeholder-gray-400 text-sm focus:outline-none focus:border-brand-red" />
+                    </div>
+                    <select name="category" class="w-full px-4 py-3 rounded-xl bg-brand-dark border border-white/15 text-white text-sm focus:outline-none focus:border-brand-red">
+                      <option value="Player Registration & Trials">Player Registration & Exposure</option>
+                      <option value="Domestic Cricket Tournament">Domestic Cricket Tournament</option>
+                      <option value="International Cricket Tour">International Cricket Tour</option>
+                      <option value="Corporate Cricket Event">Corporate Cricket Event</option>
+                      <option value="Club Partnership / Sponsorship">Club Partnership / Sponsorship</option>
+                    </select>
+                    <textarea name="detail" rows="3" required placeholder="Tell us about your cricketing goals, squad, or enquiry..." class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white placeholder-gray-400 text-sm focus:outline-none focus:border-brand-red"></textarea>
+                    <label class="flex items-start text-xs text-gray-400 space-x-2">
+                      <input type="checkbox" required class="mt-0.5 accent-brand-red" />
+                      <span>I consent to Elite Cricket Club, Silpara contacting me regarding my enquiry in accordance with the Privacy Policy.</span>
+                    </label>
+                    <button type="submit" class="w-full py-3.5 rounded-xl bg-brand-red hover:bg-brand-accent text-white font-heading font-bold text-xs uppercase tracking-wider transition">
+                      Submit Enquiry
+                    </button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderAboutPage() {
+      const objectives = [
+        'Organise structured cricket tournaments across India with participating cricket clubs.',
+        'Facilitate proposed international cricket tours to England, South Africa, Kenya, Dubai, and Australia.',
+        'Arrange friendly and competitive bilateral matches with overseas cricket clubs.',
+        'Provide competitive platforms to aspiring, amateur, struggling, and experienced cricket players.',
+        'Help players gain real match experience and showcase their cricketing abilities.',
+        'Build enduring networks with domestic and international cricket clubs.',
+        'Engage corporates and business professionals passionate about cricket.',
+        'Organise corporate cricket tournaments and employee engagement programmes.',
+        'Develop transparent relationships with sponsors, sports brands, and business partners.'
+      ];
+
+      return `
+        <div class="fade-in">
+          <section class="bg-brand-dark text-white py-16 border-b-4 border-brand-red">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="text-xs text-brand-gold font-bold uppercase tracking-widest mb-2">Home / About Us</div>
+              <h1 class="font-heading font-black text-3xl sm:text-5xl mb-4">About Elite Cricket Club, Silpara</h1>
+              <p class="text-gray-300 max-w-3xl text-base">Headquartered in Silpara, Kolkata, West Bengal, India — connecting local cricketing talent with domestic tournaments and international sporting communities.</p>
+            </div>
+          </section>
+
+          <section class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="p-8 rounded-2xl bg-brand-light border-l-4 border-brand-red">
+                  <span class="text-xs font-heading font-bold uppercase text-brand-red">Our Vision</span>
+                  <h2 class="font-heading font-extrabold text-2xl text-brand-charcoal mt-1 mb-3">Beyond Boundaries. Beyond Borders.</h2>
+                  <p class="text-sm text-gray-600 leading-relaxed">
+                    To emerge as a trusted, professionally governed Indian cricket organisation that bridges grassroots and club-level cricketers with competitive national tournaments and global cricketing cultures.
+                  </p>
+                </div>
+                <div class="p-8 rounded-2xl bg-brand-charcoal text-white border-l-4 border-brand-gold">
+                  <span class="text-xs font-heading font-bold uppercase text-brand-gold">Our Mission</span>
+                  <h2 class="font-heading font-extrabold text-2xl mt-1 mb-3">Opportunity Through Structure</h2>
+                  <p class="text-sm text-gray-300 leading-relaxed">
+                    To deliver well-organised domestic leagues, transparent overseas tour pathways, corporate cricket engagements, and international club exchanges rooted in sportsmanship and integrity.
+                  </p>
+                </div>
+              </div>
+
+              <div>
+                <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-brand-charcoal mb-6">9 Core Organisational Objectives</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  ${objectives.map((obj, idx) => `
+                    <div class="p-5 rounded-xl border border-gray-200 bg-white flex items-start">
+                      <span class="w-7 h-7 rounded-lg bg-brand-red text-white font-heading font-bold text-xs flex items-center justify-center shrink-0 mr-3">${idx + 1}</span>
+                      <p class="text-xs sm:text-sm text-gray-700 leading-relaxed">${obj}</p>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+
+              <!-- Leadership & Governance Transparency -->
+              <div class="p-8 rounded-2xl bg-brand-light border border-gray-200">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+                  <div>
+                    <span class="text-xs font-heading font-bold uppercase text-brand-red">Governance & Leadership</span>
+                    <h3 class="font-heading font-extrabold text-2xl text-brand-charcoal">Management & Operations Desk</h3>
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-white border border-gray-300 text-xs font-semibold text-gray-600">Verified Profiles Only</span>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                  ${[
+                    { role: 'Club Founder & Director', name: '[Official Leadership Profile Placeholder]', loc: 'Silpara, Kolkata HQ' },
+                    { role: 'Tournament & League Operations', name: '[Domestic Operations Lead Placeholder]', loc: 'India Tournament Desk' },
+                    { role: 'International Tours & Partnerships', name: '[Global Relations Coordinator Placeholder]', loc: 'Overseas Tour Desk' }
+                  ].map(leader => `
+                    <div class="bg-white p-6 rounded-xl border border-gray-200">
+                      <div class="w-12 h-12 rounded-full bg-brand-charcoal text-brand-gold flex items-center justify-center mb-4">
+                        <i data-lucide="user" class="w-6 h-6"></i>
+                      </div>
+                      <div class="text-xs text-brand-red font-bold uppercase">${leader.role}</div>
+                      <div class="font-heading font-bold text-base text-brand-charcoal mt-1">${leader.name}</div>
+                      <div class="text-xs text-gray-500 mt-1">${leader.loc}</div>
+                    </div>
+                  `).join('')}
+                </div>
+                <p class="text-xs text-gray-500 mt-6">
+                  <strong>Institutional Integrity Note:</strong> Elite Cricket Club, Silpara publishes only verified milestones, confirmed affiliations, and approved leadership details. No unverified tournament records or third-party endorsements are claimed.
+                </p>
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    window.filterTournaments = function(category) {
+      const cards = document.querySelectorAll('.tournament-card');
+      document.querySelectorAll('.tourney-filter-btn').forEach(btn => {
+        if (btn.dataset.cat === category) {
+          btn.classList.add('bg-brand-red', 'text-white');
+          btn.classList.remove('bg-gray-100', 'text-brand-charcoal');
+        } else {
+          btn.classList.remove('bg-brand-red', 'text-white');
+          btn.classList.add('bg-gray-100', 'text-brand-charcoal');
+        }
+      });
+      cards.forEach(card => {
+        if (category === 'All' || card.dataset.cat === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    };
+
+    function renderTournamentsPage() {
+      const categories = ['All', 'Invitational', 'League', 'Knockout', 'Bilateral', 'Corporate'];
+      return `
+        <div class="fade-in">
+          <section class="bg-brand-dark text-white py-16 border-b-4 border-brand-red">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="text-xs text-brand-gold font-bold uppercase tracking-widest mb-2">Home / Domestic Tournaments</div>
+              <h1 class="font-heading font-black text-3xl sm:text-5xl mb-4">Domestic Cricket Tournaments</h1>
+              <p class="text-gray-300 max-w-3xl text-base">Inter-club tournaments, invitational trophies, weekend leagues, knockout series, and bilateral matches organised across Kolkata and India.</p>
+            </div>
+          </section>
+
+          <section class="py-14 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="flex flex-wrap gap-2 mb-10">
+                ${categories.map((cat, i) => `
+                  <button onclick="filterTournaments('${cat}')" data-cat="${cat}"
+                    class="tourney-filter-btn px-4 py-2 rounded-xl font-heading font-bold text-xs uppercase tracking-wider transition ${i === 0 ? 'bg-brand-red text-white' : 'bg-gray-100 text-brand-charcoal hover:bg-gray-200'}">
+                    ${cat}
+                  </button>
+                `).join('')}
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                ${APP_STATE.tournaments.map(t => `
+                  <div data-cat="${t.category}" class="tournament-card rounded-2xl border border-gray-200 p-7 shadow-sm hover:border-brand-red transition flex flex-col justify-between">
+                    <div>
+                      <div class="flex items-center justify-between gap-2 mb-3">
+                        <span class="px-3 py-1 rounded-full bg-brand-red text-white font-heading font-bold text-xs uppercase">${t.category}</span>
+                        <span class="px-3 py-1 rounded-full bg-brand-light text-brand-charcoal font-semibold text-xs">${t.status}</span>
+                      </div>
+                      <h3 class="font-heading font-extrabold text-xl text-brand-charcoal mb-4">${t.name}</h3>
+                      <div class="space-y-2 text-xs text-gray-600 mb-6">
+                        <div><strong>Location:</strong> ${t.location}</div>
+                        <div><strong>Match Format:</strong> ${t.format}</div>
+                        <div><strong>Participation Criteria:</strong> ${t.criteria}</div>
+                        <div><strong>Schedule:</strong> ${t.schedule}</div>
+                        <div><strong>Registration Deadline:</strong> ${t.deadline}</div>
+                        <div><strong>Participation Fees:</strong> ${t.fee}</div>
+                        <div><strong>Prize Details:</strong> ${t.prize}</div>
+                      </div>
+                    </div>
+                    <button onclick="openTournamentModal('${t.id}')" class="w-full py-3.5 rounded-xl bg-brand-charcoal hover:bg-brand-red text-white font-heading font-bold text-xs uppercase tracking-wider transition">
+                      Register Team / Enquire Now
+                    </button>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderToursPage() {
+      const activeTour = APP_STATE.tours.find(t => t.id === APP_STATE.selectedTourId) || APP_STATE.tours[0];
+      return `
+        <div class="fade-in">
+          <section class="bg-brand-dark text-white py-14 border-b-4 border-brand-red">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="text-xs text-brand-gold font-bold uppercase tracking-widest mb-2">Home / International Cricket Tours</div>
+              <h1 class="font-heading font-black text-3xl sm:text-5xl mb-4">International Cricket Tours</h1>
+              <p class="text-gray-300 max-w-3xl text-sm sm:text-base mb-8">Select a destination below to review proposed tour windows, match formats, overseas club interaction, and registration guidelines.</p>
+
+              <!-- Destination Selector Pills -->
+              <div class="flex flex-wrap gap-2">
+                ${APP_STATE.tours.map(t => `
+                  <button onclick="navigateTo('tours', '${t.id}')"
+                    class="px-4 py-2.5 rounded-xl font-heading font-bold text-xs uppercase tracking-wider transition ${t.id === activeTour.id ? 'bg-brand-red text-white shadow-lg' : 'bg-white/10 text-gray-200 hover:bg-white/20'}">
+                    ${t.country}
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+
+          <!-- Destination Landing Section -->
+          <section class="py-14 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="rounded-3xl overflow-hidden shadow-xl border border-gray-200 mb-12">
+                <div class="relative h-64 sm:h-80">
+                  <img src="${activeTour.heroImg}" alt="Cricket Tour to ${activeTour.country}" class="w-full h-full object-cover" />
+                  <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-transparent flex items-end p-6 sm:p-10">
+                    <div class="text-white">
+                      <span class="px-3 py-1 rounded-full bg-brand-gold text-brand-dark font-heading font-bold text-xs uppercase">${activeTour.status}</span>
+                      <h2 class="font-heading font-black text-3xl sm:text-4xl mt-3">Cricket Tour to ${activeTour.country}</h2>
+                      <p class="text-sm text-gray-200 mt-1">${activeTour.tagline}</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-10">
+                  <div class="lg:col-span-7 space-y-6">
+                    <div>
+                      <h3 class="font-heading font-extrabold text-xl text-brand-charcoal mb-2">Destination Overview</h3>
+                      <p class="text-sm text-gray-600 leading-relaxed">${activeTour.overview}</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                      <div class="p-4 rounded-xl bg-brand-light">
+                        <div class="font-heading font-bold text-brand-red uppercase mb-1">Proposed Tour Dates</div>
+                        <div class="text-gray-700">${activeTour.proposedDates}</div>
+                      </div>
+                      <div class="p-4 rounded-xl bg-brand-light">
+                        <div class="font-heading font-bold text-brand-red uppercase mb-1">Number of Matches & Formats</div>
+                        <div class="text-gray-700">${activeTour.matchCount} (${activeTour.formats})</div>
+                      </div>
+                      <div class="p-4 rounded-xl bg-brand-light">
+                        <div class="font-heading font-bold text-brand-red uppercase mb-1">Overseas Club Interaction</div>
+                        <div class="text-gray-700">${activeTour.clubInteraction}</div>
+                      </div>
+                      <div class="p-4 rounded-xl bg-brand-light">
+                        <div class="font-heading font-bold text-brand-red uppercase mb-1">Accommodation & Travel</div>
+                        <div class="text-gray-700">${activeTour.accommodation}</div>
+                      </div>
+                    </div>
+
+                    <div class="space-y-3 text-xs text-gray-700 border-t border-gray-200 pt-5">
+                      <div><strong>Itinerary & Schedule Outline:</strong> ${activeTour.scheduleOutline}</div>
+                      <div><strong>Estimated Package:</strong> ${activeTour.estimatedPackage}</div>
+                      <div><strong>Eligibility Criteria:</strong> ${activeTour.eligibility}</div>
+                      <div><strong>Registration Process:</strong> ${activeTour.registrationProcess}</div>
+                    </div>
+
+                    <!-- FAQs -->
+                    <div class="pt-4">
+                      <h4 class="font-heading font-bold text-base text-brand-charcoal mb-3">Frequently Asked Questions</h4>
+                      <div class="space-y-3">
+                        ${activeTour.faqs.map(f => `
+                          <div class="p-4 rounded-xl border border-gray-200">
+                            <div class="font-heading font-bold text-xs text-brand-charcoal mb-1">${f.q}</div>
+                            <div class="text-xs text-gray-600">${f.a}</div>
+                          </div>
+                        `).join('')}
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Tour Enquiry Form -->
+                  <div class="lg:col-span-5">
+                    <div class="bg-brand-charcoal text-white rounded-2xl p-6 sm:p-8 sticky top-24">
+                      <span class="text-xs font-heading font-bold uppercase text-brand-gold">Tour Expression of Interest</span>
+                      <h3 class="font-heading font-extrabold text-xl mt-1 mb-2">Enquire: ${activeTour.country} Tour</h3>
+                      <p class="text-xs text-gray-400 mb-5">Register individual or club squad interest to receive the official tour dossier once dates are finalised.</p>
+                      <form onsubmit="handleFormSubmit(event, 'International Tour: ${activeTour.country}')" class="space-y-3.5">
+                        <input type="text" name="name" required placeholder="Full Name / Club Name *" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white placeholder-gray-400 text-sm" />
+                        <input type="tel" name="phone" required placeholder="WhatsApp / Mobile Number *" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white placeholder-gray-400 text-sm" />
+                        <input type="email" name="email" required placeholder="Email Address *" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white placeholder-gray-400 text-sm" />
+                        <select name="category" class="w-full px-4 py-3 rounded-xl bg-brand-dark border border-white/15 text-white text-sm">
+                          <option value="Individual Player">Individual Registered Player</option>
+                          <option value="Club Squad (14-18 Players)">Full Club Squad (14–18 Players)</option>
+                          <option value="Corporate Touring Group">Corporate Touring Group</option>
+                        </select>
+                        <textarea name="detail" rows="3" required placeholder="Playing role, passport status, or squad size..." class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white placeholder-gray-400 text-sm"></textarea>
+                        <button type="submit" class="w-full py-3.5 rounded-xl bg-brand-red hover:bg-brand-accent text-white font-heading font-bold text-xs uppercase tracking-wider">
+                          Request ${activeTour.country} Tour Dossier
+                        </button>
+                      </form>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderPlayersPage() {
+      return `
+        <div class="fade-in">
+          <section class="bg-brand-dark text-white py-14 border-b-4 border-brand-red">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="text-xs text-brand-gold font-bold uppercase tracking-widest mb-2">Home / Player Registration & Development</div>
+              <h1 class="font-heading font-black text-3xl sm:text-5xl mb-4">Player Registration & Pathway</h1>
+              <p class="text-gray-300 max-w-3xl text-base">Open to aspiring, amateur, club-level, and experienced cricketers seeking structured domestic match exposure and international tour opportunities.</p>
+            </div>
+          </section>
+
+          <section class="py-14 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
+              <!-- Registration Form -->
+              <div class="lg:col-span-7">
+                <div class="rounded-2xl border border-gray-200 p-6 sm:p-8 shadow-sm">
+                  <h2 class="font-heading font-extrabold text-2xl text-brand-charcoal mb-2">Digital Player Registration Form</h2>
+                  <p class="text-xs text-gray-500 mb-6">Complete your cricketing profile below. Fields update your live player card preview on the right.</p>
+
+                  <form onsubmit="handlePlayerRegistration(event)" class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                      <div class="sm:col-span-2">
+                        <label class="block text-xs font-bold text-gray-700 mb-1">Full Name *</label>
+                        <input id="reg-name" oninput="updatePlayerPreview()" type="text" name="name" required placeholder="e.g., Arjun Sen" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm" />
+                      </div>
+                      <div>
+                        <label class="block text-xs font-bold text-gray-700 mb-1">Age *</label>
+                        <input id="reg-age" oninput="updatePlayerPreview()" type="number" min="12" max="65" name="age" required placeholder="22" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm" />
+                      </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <div>
+                        <label class="block text-xs font-bold text-gray-700 mb-1">Mobile / WhatsApp *</label>
+                        <input type="tel" name="phone" required placeholder="+91 98XXX XXXXX" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm" />
+                      </div>
+                      <div>
+                        <label class="block text-xs font-bold text-gray-700 mb-1">Email Address *</label>
+                        <input type="email" name="email" required placeholder="player@example.com" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm" />
+                      </div>
+                    </div>
+
+                    <div>
+                      <label class="block text-xs font-bold text-gray-700 mb-1">City, State & Country *</label>
+                      <input id="reg-location" oninput="updatePlayerPreview()" type="text" name="location" required placeholder="Kolkata, West Bengal, India" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm" />
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                      <div>
+                        <label class="block text-xs font-bold text-gray-700 mb-1">Primary Playing Role *</label>
+                        <select id="reg-role" onchange="updatePlayerPreview()" name="role" class="w-full px-3 py-3 rounded-xl border border-gray-300 text-sm bg-white">
+                          <option value="Top-Order Batter">Top-Order Batter</option>
+                          <option value="Middle-Order Batter">Middle-Order Batter</option>
+                          <option value="Batting All-Rounder">Batting All-Rounder</option>
+                          <option value="Bowling All-Rounder">Bowling All-Rounder</option>
+                          <option value="Wicketkeeper-Batter">Wicketkeeper-Batter</option>
+                          <option value="Fast / Medium Bowler">Fast / Medium Bowler</option>
+                          <option value="Spin Bowler">Spin Bowler</option>
+                        </select>
+                      </div>
+                      <div>
+                        <label class="block text-xs font-bold text-gray-700 mb-1">Batting Style</label>
+                        <select id="reg-bat" onchange="updatePlayerPreview()" name="batStyle" class="w-full px-3 py-3 rounded-xl border border-gray-300 text-sm bg-white">
+                          <option value="Right-Hand Bat">Right-Hand Bat</option>
+                          <option value="Left-Hand Bat">Left-Hand Bat</option>
+                        </select>
+                      </div>
+                      <div>
+                        <label class="block text-xs font-bold text-gray-700 mb-1">Bowling Style</label>
+                        <select id="reg-bowl" onchange="updatePlayerPreview()" name="bowlStyle" class="w-full px-3 py-3 rounded-xl border border-gray-300 text-sm bg-white">
+                          <option value="Right-Arm Medium / Fast">Right-Arm Medium / Fast</option>
+                          <option value="Left-Arm Medium / Fast">Left-Arm Medium / Fast</option>
+                          <option value="Right-Arm Off / Leg Spin">Right-Arm Off / Leg Spin</option>
+                          <option value="Left-Arm Orthodox / Wrist Spin">Left-Arm Spin</option>
+                          <option value="Non-Bowler">Non-Bowler</option>
+                        </select>
+                      </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <div>
+                        <label class="block text-xs font-bold text-gray-700 mb-1">Preferred Match Format</label>
+                        <select name="formatPref" class="w-full px-3 py-3 rounded-xl border border-gray-300 text-sm bg-white">
+                          <option value="All Formats (T20, One-Day, Red Ball)">All Formats (T20, One-Day, Red Ball)</option>
+                          <option value="T20 White Ball">T20 White Ball</option>
+                          <option value="40 / 50-Over Limited Overs">40 / 50-Over Limited Overs</option>
+                          <option value="Multi-Day Red Ball">Multi-Day Red Ball</option>
+                        </select>
+                      </div>
+                      <div>
+                        <label class="block text-xs font-bold text-gray-700 mb-1">Preferred International Tour</label>
+                        <select id="reg-tour" onchange="updatePlayerPreview()" name="tourPref" class="w-full px-3 py-3 rounded-xl border border-gray-300 text-sm bg-white">
+                          <option value="Domestic Tournaments Only">Domestic Tournaments Only</option>
+                          <option value="England (Proposed)">England (Proposed)</option>
+                          <option value="South Africa (Proposed)">South Africa (Proposed)</option>
+                          <option value="Kenya (Proposed)">Kenya (Proposed)</option>
+                          <option value="Dubai, UAE (Proposed)">Dubai, UAE (Proposed)</option>
+                          <option value="Australia (Proposed)">Australia (Proposed)</option>
+                        </select>
+                      </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <div>
+                        <label class="block text-xs font-bold text-gray-700 mb-1">Player Photograph (Optional)</label>
+                        <input type="file" accept="image/*" onchange="handlePhotoPreview(event)" class="w-full text-xs text-gray-500 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:bg-brand-red/10 file:text-brand-red file:font-bold" />
+                      </div>
+                      <div>
+                        <label class="block text-xs font-bold text-gray-700 mb-1">Video Highlights Link (YouTube/Drive)</label>
+                        <input type="url" name="videoUrl" placeholder="https://youtube.com/..." class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm" />
+                      </div>
+                    </div>
+
+                    <div>
+                      <label class="block text-xs font-bold text-gray-700 mb-1">Previous Cricket Experience & Performance Summary *</label>
+                      <textarea name="experience" rows="3" required placeholder="Mention current club/school/corporate team, division experience, and notable match performances..." class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm"></textarea>
+                    </div>
+
+                    <!-- Mandatory Selection Transparency Disclaimer -->
+                    <div class="p-4 rounded-xl bg-amber-50 border border-amber-300 text-xs text-amber-900">
+                      <strong>Important Selection Disclaimer:</strong> Registration or participation in Elite Cricket Club tournaments, trials, or international tours provides competitive match exposure only and <strong>does NOT guarantee</strong> professional cricket selection, state/national representation, franchise contracts, or career placement.
+                    </div>
+
+                    <label class="flex items-start text-xs text-gray-600 space-x-2">
+                      <input type="checkbox" required class="mt-0.5 accent-brand-red" />
+                      <span>I acknowledge the selection disclaimer above and consent to Elite Cricket Club, Silpara storing my player profile for match & tour communications.</span>
+                    </label>
+
+                    <button type="submit" class="w-full py-4 rounded-xl bg-brand-red hover:bg-brand-deep text-white font-heading font-bold text-xs uppercase tracking-wider shadow-lg">
+                      Complete Player Registration
+                    </button>
+                  </form>
+                </div>
+              </div>
+
+              <!-- Live Digital Player Card Preview -->
+              <div class="lg:col-span-5">
+                <div class="sticky top-24 space-y-6">
+                  <div class="rounded-3xl bg-gradient-to-br from-brand-dark via-brand-charcoal to-brand-deep text-white p-7 shadow-2xl border-2 border-brand-gold/50">
+                    <div class="flex items-center justify-between border-b border-white/15 pb-4 mb-5">
+                      <div>
+                        <div class="text-[10px] font-heading font-bold tracking-[0.2em] text-brand-gold uppercase">Elite Cricket Club • Silpara</div>
+                        <div class="font-heading font-extrabold text-sm">DIGITAL PLAYER IDENTITY CARD</div>
+                      </div>
+                      <span class="px-2.5 py-1 rounded bg-brand-red text-[10px] font-heading font-bold uppercase">Preview</span>
+                    </div>
+
+                    <div class="flex items-center space-x-4 mb-6">
+                      <div class="w-20 h-20 rounded-2xl bg-white/10 border border-white/20 flex items-center justify-center overflow-hidden shrink-0">
+                        <img id="preview-avatar" src="" alt="Player" class="hidden w-full h-full object-cover" />
+                        <i id="preview-avatar-icon" data-lucide="user" class="w-9 h-9 text-gray-400"></i>
+                      </div>
+                      <div>
+                        <h3 id="preview-name" class="font-heading font-extrabold text-xl">Your Player Name</h3>
+                        <div id="preview-role" class="text-xs font-bold text-brand-red uppercase mt-0.5">Top-Order Batter</div>
+                        <div class="text-xs text-gray-400 mt-1"><span id="preview-age">--</span> • <span id="preview-location">Kolkata, West Bengal, India</span></div>
+                      </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-3 text-xs bg-black/30 rounded-2xl p-4">
+                      <div>
+                        <span class="text-gray-400 block text-[10px] uppercase">Batting</span>
+                        <strong id="preview-bat">Right-Hand Bat</strong>
+                      </div>
+                      <div>
+                        <span class="text-gray-400 block text-[10px] uppercase">Bowling</span>
+                        <strong id="preview-bowl">Right-Arm Medium / Fast</strong>
+                      </div>
+                      <div class="col-span-2 pt-2 border-t border-white/10">
+                        <span class="text-gray-400 block text-[10px] uppercase">Tour / Pathway Interest</span>
+                        <strong id="preview-tour" class="text-brand-gold">Domestic Tournaments Only</strong>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderCorporatePage() {
+      const offerings = [
+        'Corporate Cricket Tournaments & Knockout Cups',
+        'Inter-Company Competitions & Industry Leagues',
+        'Employee Engagement & Wellness Cricket Days',
+        'Weekend & Floodlit Corporate Cricket Events',
+        'Customised Branded Jerseys, Umpiring & Scoring',
+        'Leadership & Team-Building Activities Through Cricket'
+      ];
+      return `
+        <div class="fade-in">
+          <section class="bg-brand-dark text-white py-16 border-b-4 border-brand-red">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="text-xs text-brand-gold font-bold uppercase tracking-widest mb-2">Home / Corporate Cricket</div>
+              <h1 class="font-heading font-black text-3xl sm:text-5xl mb-4">Corporate Cricket Solutions</h1>
+              <p class="text-gray-300 max-w-3xl text-base mb-6">End-to-end corporate cricket tournaments, inter-company leagues, and high-energy employee engagement events managed from Kolkata.</p>
+              <a href="#corporate-form" class="inline-flex items-center px-6 py-3.5 rounded-xl bg-brand-red hover:bg-brand-accent text-white font-heading font-bold text-xs uppercase tracking-wider">
+                Organise Your Corporate Cricket Event
+              </a>
+            </div>
+          </section>
+
+          <section class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12">
+              <div class="lg:col-span-6 space-y-6">
+                <h2 class="font-heading font-extrabold text-3xl text-brand-charcoal">Turnkey Corporate Cricket Management</h2>
+                <p class="text-sm text-gray-600 leading-relaxed">
+                  Elite Cricket Club partners with HR leaders, corporate sports committees, and business houses to deliver seamless match-day experiences — from ground booking and certified umpires to live scoring and awards.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  ${offerings.map(o => `
+                    <div class="p-4 rounded-xl bg-brand-light flex items-start">
+                      <i data-lucide="check-circle" class="w-4 h-4 text-brand-red mr-2.5 mt-0.5 shrink-0"></i>
+                      <span class="text-xs font-semibold text-brand-charcoal">${o}</span>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+
+              <div id="corporate-form" class="lg:col-span-6">
+                <div class="bg-brand-charcoal text-white rounded-2xl p-8 shadow-xl border-t-4 border-brand-red">
+                  <h3 class="font-heading font-extrabold text-2xl mb-2">Organise Your Corporate Cricket Event</h3>
+                  <p class="text-xs text-gray-400 mb-6">Share your preferred dates and team count for a tailored event proposal.</p>
+                  <form onsubmit="handleFormSubmit(event, 'Corporate Cricket Event')" class="space-y-4">
+                    <input type="text" name="company" required placeholder="Company / Organisation Name *" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white placeholder-gray-400 text-sm" />
+                    <input type="text" name="name" required placeholder="Contact Person & Designation *" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white placeholder-gray-400 text-sm" />
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <input type="tel" name="phone" required placeholder="Official Phone *" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white placeholder-gray-400 text-sm" />
+                      <input type="email" name="email" required placeholder="Corporate Email *" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white placeholder-gray-400 text-sm" />
+                    </div>
+                    <textarea name="detail" rows="3" required placeholder="Expected number of teams/employees, preferred month, and city..." class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white placeholder-gray-400 text-sm"></textarea>
+                    <button type="submit" class="w-full py-3.5 rounded-xl bg-brand-red hover:bg-brand-accent text-white font-heading font-bold text-xs uppercase tracking-wider">
+                      Request Corporate Proposal
+                    </button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderPartnershipsPage() {
+      return `
+        <div class="fade-in">
+          <section class="bg-brand-dark text-white py-16 border-b-4 border-brand-red">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="text-xs text-brand-gold font-bold uppercase tracking-widest mb-2">Home / Club Partnerships & Sponsorships</div>
+              <h1 class="font-heading font-black text-3xl sm:text-5xl mb-4">International Club Partnerships & Sponsorships</h1>
+              <p class="text-gray-300 max-w-3xl text-base">Collaborating with domestic and overseas cricket clubs, sports brands, travel partners, and corporate sponsors.</p>
+            </div>
+          </section>
+
+          <section class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+              <!-- Club Partnerships -->
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                <div class="lg:col-span-6 space-y-4">
+                  <span class="text-xs font-heading font-bold uppercase text-brand-red">For Domestic & Overseas Clubs</span>
+                  <h2 class="font-heading font-extrabold text-3xl text-brand-charcoal">International Club Partnerships</h2>
+                  <p class="text-sm text-gray-600 leading-relaxed">
+                    We welcome cricket clubs, academies, and associations in India and abroad to partner on bilateral series, hosting visiting squads, club exchange programmes, and joint tournaments.
+                  </p>
+                  <ul class="space-y-2 text-xs text-gray-700">
+                    <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-brand-red mr-2"></i>International Bilateral Matches & Reciprocal Tours</li>
+                    <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-brand-red mr-2"></i>Hosting Visiting Overseas Teams in Kolkata & India</li>
+                    <li class="flex items-center"><i data-lucide="check" class="w-4 h-4 text-brand-red mr-2"></i>Joint Tournament Organisation & Club Exchange</li>
+                  </ul>
+                </div>
+                <div class="lg:col-span-6 bg-brand-light p-7 rounded-2xl border border-gray-200">
+                  <h3 class="font-heading font-bold text-xl text-brand-charcoal mb-4">Cricket Club Partnership Enquiry</h3>
+                  <form onsubmit="handleFormSubmit(event, 'Club Partnership Proposal')" class="space-y-3.5">
+                    <input type="text" name="name" required placeholder="Club / Association Name *" class="w-full px-4 py-3 rounded-xl bg-white border border-gray-300 text-sm" />
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                      <input type="text" name="category" required placeholder="City & Country *" class="w-full px-4 py-3 rounded-xl bg-white border border-gray-300 text-sm" />
+                      <input type="email" name="email" required placeholder="Official Club Email *" class="w-full px-4 py-3 rounded-xl bg-white border border-gray-300 text-sm" />
+                    </div>
+                    <input type="tel" name="phone" required placeholder="Secretary / Coordinator Phone *" class="w-full px-4 py-3 rounded-xl bg-white border border-gray-300 text-sm" />
+                    <textarea name="detail" rows="3" required placeholder="Describe bilateral match, tour hosting, or exchange proposal..." class="w-full px-4 py-3 rounded-xl bg-white border border-gray-300 text-sm"></textarea>
+                    <button type="submit" class="w-full py-3.5 rounded-xl bg-brand-charcoal hover:bg-brand-red text-white font-heading font-bold text-xs uppercase tracking-wider">
+                      Submit Club Partnership Proposal
+                    </button>
+                  </form>
+                </div>
+              </div>
+
+              <!-- Sponsorship Packages -->
+              <div class="border-t border-gray-200 pt-14">
+                <div class="text-center max-w-2xl mx-auto mb-10">
+                  <span class="text-xs font-heading font-bold uppercase text-brand-red">Commercial Alliances</span>
+                  <h2 class="font-heading font-extrabold text-3xl text-brand-charcoal mt-1">Sponsorship & Business Partnerships</h2>
+                  <p class="text-xs text-gray-600 mt-2">Customised brand integration across tournaments, team apparel, digital broadcasts, and international tours. Package tariffs shared upon formal approval.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+                  ${[
+                    { tier: 'Title & Principal Partner', perks: ['Tournament / Tour Naming Rights', 'Primary Jersey Front Branding', 'Perimeter & Presentation Backdrop Presence', 'Digital & Social Campaign Integration'] },
+                    { tier: 'Official Apparel & Equipment Partner', perks: ['Official Match Kit & Training Gear Branding', 'On-Ground Product Showcase Stalls', 'Player & Club Network Access', 'Website & Event Programme Feature'] },
+                    { tier: 'Associate & Hospitality Partner', perks: ['Travel, Hospitality or Category Exclusivity', 'Boundary & Dugout Branding', 'Corporate VIP Match Invitations', 'Co-Branded Digital Content'] }
+                  ].map(pkg => `
+                    <div class="rounded-2xl border border-gray-200 p-6 bg-white flex flex-col justify-between">
+                      <div>
+                        <span class="px-2.5 py-1 rounded bg-brand-gold/20 text-brand-charcoal font-heading font-bold text-[11px] uppercase">Custom Tariff</span>
+                        <h3 class="font-heading font-extrabold text-lg text-brand-charcoal mt-3 mb-4">${pkg.tier}</h3>
+                        <ul class="space-y-2 text-xs text-gray-600 mb-6">
+                          ${pkg.perks.map(p => `<li class="flex items-start"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-red mr-2 mt-0.5 shrink-0"></i>${p}</li>`).join('')}
+                        </ul>
+                      </div>
+                      <div class="text-[11px] text-gray-400 italic">Commercial deck & pricing shared upon enquiry</div>
+                    </div>
+                  `).join('')}
+                </div>
+
+                <div class="max-w-3xl mx-auto bg-brand-charcoal text-white p-8 rounded-2xl border-t-4 border-brand-gold">
+                  <h3 class="font-heading font-extrabold text-xl mb-4">Request Sponsorship Deck</h3>
+                  <form onsubmit="handleFormSubmit(event, 'Sponsorship Enquiry')" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <input type="text" name="name" required placeholder="Brand / Company Name *" class="px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white placeholder-gray-400 text-sm" />
+                    <input type="email" name="email" required placeholder="Business Email *" class="px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white placeholder-gray-400 text-sm" />
+                    <input type="tel" name="phone" required placeholder="Contact Phone *" class="px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white placeholder-gray-400 text-sm" />
+                    <select name="tier" class="px-4 py-3 rounded-xl bg-brand-dark border border-white/15 text-white text-sm">
+                      <option value="Title / Principal Sponsor">Title / Principal Sponsor</option>
+                      <option value="Apparel / Equipment Sponsor">Apparel / Equipment Sponsor</option>
+                      <option value="Travel / Hospitality Partner">Travel / Hospitality Partner</option>
+                      <option value="Event / Associate Sponsor">Event / Associate Sponsor</option>
+                    </select>
+                    <textarea name="detail" rows="2" required placeholder="Specify sponsorship objectives..." class="sm:col-span-2 px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white placeholder-gray-400 text-sm"></textarea>
+                    <button type="submit" class="sm:col-span-2 py-3.5 rounded-xl bg-brand-red hover:bg-brand-accent text-white font-heading font-bold text-xs uppercase tracking-wider">
+                      Submit Sponsorship Enquiry
+                    </button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    window.filterGallery = function(category) {
+      document.querySelectorAll('.gallery-item').forEach(el => {
+        if (category === 'All' || el.dataset.cat === category) {
+          el.classList.remove('hidden');
+        } else {
+          el.classList.add('hidden');
+        }
+      });
+    };
+
+    function renderGalleryPage() {
+      const cats = ['All', 'Cricket Tournaments', 'Team Photographs', 'Match Highlights', 'Player Performances', 'International Tours', 'Corporate Cricket', 'Award Ceremonies'];
+      return `
+        <div class="fade-in">
+          <section class="bg-brand-dark text-white py-16 border-b-4 border-brand-red">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="text-xs text-brand-gold font-bold uppercase tracking-widest mb-2">Home / Visual Gallery</div>
+              <h1 class="font-heading font-black text-3xl sm:text-5xl mb-4">Cricket Moments & Visual Showcase</h1>
+              <p class="text-gray-300 max-w-3xl text-base">Explore match environments, training preparations, corporate leagues, and international tour venues.</p>
+            </div>
+          </section>
+
+          <section class="py-14 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="flex flex-wrap gap-2 mb-8">
+                ${cats.map(c => `
+                  <button onclick="filterGallery('${c}')" class="px-3.5 py-2 rounded-xl bg-gray-100 hover:bg-brand-red hover:text-white text-brand-charcoal font-heading font-bold text-xs uppercase transition">
+                    ${c}
+                  </button>
+                `).join('')}
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                ${APP_STATE.gallery.map(item => `
+                  <div onclick="openLightbox(${item.id})" data-cat="${item.category}" class="gallery-item cursor-pointer group rounded-2xl overflow-hidden shadow-md border border-gray-200 bg-brand-dark">
+                    <div class="relative h-56 overflow-hidden">
+                      <img src="${item.img}" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+                      <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent"></div>
+                      <div class="absolute bottom-3 left-3 right-3 text-white">
+                        <span class="text-[10px] font-bold uppercase text-brand-gold">${item.category}</span>
+                        <h3 class="font-heading font-bold text-sm leading-snug">${item.title}</h3>
+                      </div>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderNewsPage() {
+      return `
+        <div class="fade-in">
+          <section class="bg-brand-dark text-white py-16 border-b-4 border-brand-red">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="text-xs text-brand-gold font-bold uppercase tracking-widest mb-2">Home / News & Blog</div>
+              <h1 class="font-heading font-black text-3xl sm:text-5xl mb-4">News, Tour Updates & Cricket Insights</h1>
+              <p class="text-gray-300 max-w-3xl text-base">Official announcements, tournament circulars, international tour updates, and cricket development resources.</p>
+            </div>
+          </section>
+
+          <section class="py-14 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+              ${APP_STATE.news.map(art => `
+                <article class="rounded-2xl border border-gray-200 overflow-hidden shadow-sm hover:shadow-xl transition flex flex-col justify-between">
+                  <div>
+                    <img src="${art.image}" alt="${art.title}" class="w-full h-52 object-cover" />
+                    <div class="p-6">
+                      <div class="flex items-center justify-between text-xs mb-2">
+                        <span class="font-heading font-bold uppercase text-brand-red">${art.category}</span>
+                        <span class="text-gray-400">${art.date}</span>
+                      </div>
+                      <h2 class="font-heading font-extrabold text-xl text-brand-charcoal mb-3">${art.title}</h2>
+                      <p class="text-sm text-gray-600 leading-relaxed mb-4">${art.summary}</p>
+                    </div>
+                  </div>
+                  <div class="px-6 pb-6">
+                    <button onclick="openArticleModal('${art.id}')" class="inline-flex items-center text-xs font-heading font-bold uppercase text-brand-red hover:underline">
+                      Read Full Update <i data-lucide="arrow-right" class="w-3.5 h-3.5 ml-1.5"></i>
+                    </button>
+                  </div>
+                </article>
+              `).join('')}
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderContactPage() {
+      return `
+        <div class="fade-in">
+          <section class="bg-brand-dark text-white py-16 border-b-4 border-brand-red">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="text-xs text-brand-gold font-bold uppercase tracking-widest mb-2">Home / Contact Us</div>
+              <h1 class="font-heading font-black text-3xl sm:text-5xl mb-4">Contact Elite Cricket Club, Silpara</h1>
+              <p class="text-gray-300 max-w-3xl text-base">Connect with our headquarters in Silpara, Kolkata for tournaments, player registration, international tours, and corporate enquiries.</p>
+            </div>
+          </section>
+
+          <section class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
+              <div class="lg:col-span-5 space-y-6">
+                <div class="p-6 rounded-2xl bg-brand-light space-y-4">
+                  <h2 class="font-heading font-extrabold text-xl text-brand-charcoal">Headquarters Details</h2>
+                  <div class="flex items-start text-sm text-gray-700">
+                    <i data-lucide="map-pin" class="w-5 h-5 text-brand-red mr-3 mt-0.5 shrink-0"></i>
+                    <div><strong>Address:</strong><br/>${APP_STATE.contactInfo.clubName}, ${APP_STATE.contactInfo.address}</div>
+                  </div>
+                  <div class="flex items-start text-sm text-gray-700">
+                    <i data-lucide="phone" class="w-5 h-5 text-brand-red mr-3 mt-0.5 shrink-0"></i>
+                    <div><strong>Official Contact:</strong><br/>${APP_STATE.contactInfo.phone}</div>
+                  </div>
+                  <div class="flex items-start text-sm text-gray-700">
+                    <i data-lucide="mail" class="w-5 h-5 text-brand-red mr-3 mt-0.5 shrink-0"></i>
+                    <div><strong>Official Email:</strong><br/>${APP_STATE.contactInfo.email}</div>
+                  </div>
+                  <div class="flex items-start text-sm text-gray-700">
+                    <i data-lucide="clock" class="w-5 h-5 text-brand-red mr-3 mt-0.5 shrink-0"></i>
+                    <div><strong>Desk Hours:</strong><br/>${APP_STATE.contactInfo.hours}</div>
+                  </div>
+                  <button onclick="openWhatsAppChat('Direct Contact Page Enquiry')" class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-heading font-bold text-xs uppercase tracking-wider flex items-center justify-center">
+                    <i data-lucide="message-circle" class="w-4 h-4 mr-2"></i> Connect on WhatsApp
+                  </button>
+                </div>
+
+                <!-- Embedded Google Map for Silpara, Kolkata -->
+                <div class="rounded-2xl overflow-hidden border border-gray-200 h-64">
+                  <iframe
+                    title="Elite Cricket Club Silpara Kolkata Map"
+                    src="https://www.google.com/maps?q=Silpara,Kolkata,West+Bengal,India&output=embed"
+                    class="w-full h-full border-0"
+                    loading="lazy"></iframe>
+                </div>
+              </div>
+
+              <div class="lg:col-span-7">
+                <div class="rounded-2xl border border-gray-200 p-8 shadow-sm">
+                  <h2 class="font-heading font-extrabold text-2xl text-brand-charcoal mb-2">Send Us a Message</h2>
+                  <p class="text-xs text-gray-500 mb-6">All enquiries are logged and routed to the appropriate division at Elite Cricket Club, Silpara.</p>
+                  <form onsubmit="handleFormSubmit(event, 'General Contact Enquiry')" class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <input type="text" name="name" required placeholder="Your Full Name *" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm" />
+                      <input type="tel" name="phone" required placeholder="Phone / WhatsApp *" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm" />
+                    </div>
+                    <input type="email" name="email" required placeholder="Email Address *" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm" />
+                    <select name="category" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm bg-white">
+                      <option value="General Enquiry">General Enquiry</option>
+                      <option value="Player Registration">Player Registration</option>
+                      <option value="Domestic Tournament">Domestic Tournament</option>
+                      <option value="International Tour">International Tour</option>
+                      <option value="Corporate Cricket">Corporate Cricket</option>
+                      <option value="Club Partnership / Sponsorship">Club Partnership / Sponsorship</option>
+                    </select>
+                    <textarea name="detail" rows="4" required placeholder="How can Elite Cricket Club assist you?" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm"></textarea>
+                    <label class="flex items-start text-xs text-gray-600 space-x-2">
+                      <input type="checkbox" required class="mt-0.5 accent-brand-red" />
+                      <span>I agree to the Privacy Policy and consent to receive a response regarding my enquiry.</span>
+                    </label>
+                    <button type="submit" class="w-full py-4 rounded-xl bg-brand-red hover:bg-brand-deep text-white font-heading font-bold text-xs uppercase tracking-wider">
+                      Send Message
+                    </button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function renderAdminPage() {
+      if (!APP_STATE.adminAuthenticated) {
+        return `
+          <div class="min-h-[75vh] bg-brand-light flex items-center justify-center px-4 py-16 fade-in">
+            <div class="max-w-md w-full bg-white rounded-3xl p-8 shadow-xl border-t-4 border-brand-red">
+              <div class="w-12 h-12 rounded-xl bg-brand-red text-white flex items-center justify-center mb-4">
+                <i data-lucide="shield-check" class="w-6 h-6"></i>
+              </div>
+              <h1 class="font-heading font-extrabold text-2xl text-brand-charcoal mb-1">Admin CMS Portal</h1>
+              <p class="text-xs text-gray-500 mb-6">Role-based access for Elite Cricket Club, Silpara administrators.</p>
+              <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+                <div>
+                  <label class="block text-xs font-bold text-gray-700 mb-1">Select Administrator Role</label>
+                  <select id="admin-role-select" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm bg-white">
+                    <option value="Super Administrator">Super Administrator</option>
+                    <option value="Tournament & Tour Manager">Tournament & Tour Manager</option>
+                    <option value="Content & Media Editor">Content & Media Editor</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-gray-700 mb-1">Access Passcode (Demo: ECC2026)</label>
+                  <input id="admin-passcode" type="password" required placeholder="Enter passcode (ECC2026)" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm" />
+                </div>
+                <button type="submit" class="w-full py-3.5 rounded-xl bg-brand-red hover:bg-brand-deep text-white font-heading font-bold text-xs uppercase tracking-wider">
+                  Authenticate & Open CMS
+                </button>
+              </form>
+            </div>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="fade-in bg-brand-light min-h-screen py-10">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+            <!-- Admin Header -->
+            <div class="bg-brand-dark text-white rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-l-4 border-brand-red">
+              <div>
+                <span class="text-xs text-brand-gold font-bold uppercase">${APP_STATE.adminRole}</span>
+                <h1 class="font-heading font-extrabold text-2xl">Elite Cricket Club — CMS & Lead Dashboard</h1>
+              </div>
+              <div class="flex gap-3">
+                <button onclick="exportLeadsCSV()" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-heading font-bold text-xs uppercase flex items-center">
+                  <i data-lucide="download" class="w-4 h-4 mr-1.5"></i> Export Leads CSV
+                </button>
+                <button onclick="APP_STATE.adminAuthenticated = false; navigateTo('admin');" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-brand-red text-white font-heading font-bold text-xs uppercase">
+                  Sign Out
+                </button>
+              </div>
+            </div>
+
+            <!-- Stats Overview -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+              <div class="bg-white p-5 rounded-2xl border border-gray-200">
+                <div class="text-xs text-gray-500">Captured Submissions</div>
+                <div class="font-heading font-black text-3xl text-brand-red mt-1">${APP_STATE.submissions.length}</div>
+              </div>
+              <div class="bg-white p-5 rounded-2xl border border-gray-200">
+                <div class="text-xs text-gray-500">Domestic Tournaments</div>
+                <div class="font-heading font-black text-3xl text-brand-charcoal mt-1">${APP_STATE.tournaments.length}</div>
+              </div>
+              <div class="bg-white p-5 rounded-2xl border border-gray-200">
+                <div class="text-xs text-gray-500">International Tour Hubs</div>
+                <div class="font-heading font-black text-3xl text-brand-charcoal mt-1">${APP_STATE.tours.length}</div>
+              </div>
+              <div class="bg-white p-5 rounded-2xl border border-gray-200">
+                <div class="text-xs text-gray-500">Published News Articles</div>
+                <div class="font-heading font-black text-3xl text-brand-charcoal mt-1">${APP_STATE.news.length}</div>
+              </div>
+            </div>
+
+            <!-- CMS Publishing Tools -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+              <!-- Publish Domestic Tournament -->
+              <div class="bg-white p-6 rounded-2xl border border-gray-200">
+                <h2 class="font-heading font-bold text-base text-brand-charcoal mb-4">Publish Domestic Tournament</h2>
+                <form onsubmit="cmsAddTournament(event)" class="space-y-3">
+                  <input type="text" name="name" required placeholder="Tournament Name *" class="w-full px-3 py-2.5 rounded-xl border border-gray-300 text-xs" />
+                  <select name="category" class="w-full px-3 py-2.5 rounded-xl border border-gray-300 text-xs bg-white">
+                    <option value="Invitational">Invitational</option>
+                    <option value="League">League</option>
+                    <option value="Knockout">Knockout</option>
+                    <option value="Bilateral">Bilateral</option>
+                    <option value="Corporate">Corporate</option>
+                  </select>
+                  <input type="text" name="location" required placeholder="Location (e.g., Kolkata, WB) *" class="w-full px-3 py-2.5 rounded-xl border border-gray-300 text-xs" />
+                  <input type="text" name="format" required placeholder="Match Format (e.g., T20) *" class="w-full px-3 py-2.5 rounded-xl border border-gray-300 text-xs" />
+                  <input type="text" name="schedule" required placeholder="Proposed Window / Dates *" class="w-full px-3 py-2.5 rounded-xl border border-gray-300 text-xs" />
+                  <button type="submit" class="w-full py-2.5 rounded-xl bg-brand-red text-white font-heading font-bold text-xs uppercase">Publish Live</button>
+                </form>
+              </div>
+
+              <!-- Publish News Article -->
+              <div class="bg-white p-6 rounded-2xl border border-gray-200">
+                <h2 class="font-heading font-bold text-base text-brand-charcoal mb-4">Publish News / Blog Post</h2>
+                <form onsubmit="cmsAddArticle(event)" class="space-y-3">
+                  <input type="text" name="title" required placeholder="Article Headline *" class="w-full px-3 py-2.5 rounded-xl border border-gray-300 text-xs" />
+                  <select name="category" class="w-full px-3 py-2.5 rounded-xl border border-gray-300 text-xs bg-white">
+                    <option value="Club News">Club News</option>
+                    <option value="Cricket Tournament Updates">Cricket Tournament Updates</option>
+                    <option value="International Cricket Tours">International Cricket Tours</option>
+                    <option value="Player Development">Player Development</option>
+                    <option value="Corporate Cricket">Corporate Cricket</option>
+                  </select>
+                  <textarea name="summary" rows="5" required placeholder="Article content & update details..." class="w-full px-3 py-2.5 rounded-xl border border-gray-300 text-xs"></textarea>
+                  <button type="submit" class="w-full py-2.5 rounded-xl bg-brand-charcoal hover:bg-brand-red text-white font-heading font-bold text-xs uppercase">Publish Article</button>
+                </form>
+              </div>
+
+              <!-- Tour Status Manager -->
+              <div class="bg-white p-6 rounded-2xl border border-gray-200">
+                <h2 class="font-heading font-bold text-base text-brand-charcoal mb-4">International Tour Status Control</h2>
+                <div class="space-y-2.5">
+                  ${APP_STATE.tours.map(t => `
+                    <div class="p-3 rounded-xl bg-brand-light flex items-center justify-between text-xs">
+                      <div>
+                        <div class="font-bold text-brand-charcoal">${t.country}</div>
+                        <div class="text-[11px] text-gray-500">${t.status}</div>
+                      </div>
+                      <button onclick="toggleTourStatus('${t.id}')" class="px-3 py-1.5 rounded-lg bg-brand-charcoal text-white font-bold text-[11px] hover:bg-brand-red">
+                        Toggle Status
+                      </button>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+            </div>
+
+            <!-- Captured Leads & Registrations Table -->
+            <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden">
+              <div class="p-6 border-b border-gray-200 flex items-center justify-between">
+                <h2 class="font-heading font-bold text-lg text-brand-charcoal">Captured Registrations & Enquiries</h2>
+                <span class="text-xs text-gray-500">UTM Attribution Enabled</span>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-left text-xs">
+                  <thead class="bg-brand-light text-gray-600 uppercase font-heading">
+                    <tr>
+                      <th class="px-4 py-3">Ref ID</th>
+                      <th class="px-4 py-3">Category</th>
+                      <th class="px-4 py-3">Applicant</th>
+                      <th class="px-4 py-3">Contact</th>
+                      <th class="px-4 py-3">Details</th>
+                      <th class="px-4 py-3">Attribution</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-gray-200">
+                    ${APP_STATE.submissions.map(s => `
+                      <tr>
+                        <td class="px-4 py-3 font-bold text-brand-red">${s.id}</td>
+                        <td class="px-4 py-3 font-semibold">${s.type}</td>
+                        <td class="px-4 py-3">${s.name}</td>
+                        <td class="px-4 py-3">${s.phone}<br/><span class="text-gray-400">${s.email}</span></td>
+                        <td class="px-4 py-3 text-gray-600">${s.detail}</td>
+                        <td class="px-4 py-3 text-gray-500">${s.source}</td>
+                      </tr>
+                    `).join('')}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 4. INTERACTIVE HANDLERS, FORMS, CMS ACTIONS & MODALS
+    // =========================================================================
+    window.handleFormSubmit = function(event, formType) {
+      event.preventDefault();
+      const formData = new FormData(event.target);
+      const name = formData.get('name') || formData.get('company') || 'Applicant';
+      const email = formData.get('email') || 'Not provided';
+      const phone = formData.get('phone') || 'Not provided';
+      const detail = formData.get('detail') || formData.get('category') || formData.get('tier') || 'Enquiry submitted';
+
+      const newId = 'SUB-' + (1001 + APP_STATE.submissions.length);
+      APP_STATE.submissions.unshift({
+        id: newId,
+        type: formType,
+        name: name,
+        email: email,
+        phone: phone,
+        detail: detail,
+        source: `${APP_STATE.utmSource} (${APP_STATE.utmCampaign})`,
+        date: new Date().toLocaleDateString(),
+        status: 'New Lead'
+      });
+
+      event.target.reset();
+      openThankYouModal(newId, formType, name, email);
+    };
+
+    window.handlePlayerRegistration = function(event) {
+      event.preventDefault();
+      const fd = new FormData(event.target);
+      const name = fd.get('name');
+      const email = fd.get('email');
+      const phone = fd.get('phone');
+      const role = fd.get('role');
+      const tourPref = fd.get('tourPref');
+      const location = fd.get('location');
+
+      const newId = 'PLY-' + (2001 + APP_STATE.submissions.length);
+      APP_STATE.submissions.unshift({
+        id: newId,
+        type: 'Player Registration',
+        name: name,
+        email: email,
+        phone: phone,
+        detail: `${role} | ${location} | Pref: ${tourPref}`,
+        source: `${APP_STATE.utmSource}`,
+        date: new Date().toLocaleDateString(),
+        status: 'Registered'
+      });
+
+      event.target.reset();
+      openThankYouModal(newId, 'Official Player Registration', name, email);
+    };
+
+    window.updatePlayerPreview = function() {
+      const name = document.getElementById('reg-name')?.value || 'Your Player Name';
+      const age = document.getElementById('reg-age')?.value || '--';
+      const loc = document.getElementById('reg-location')?.value || 'Kolkata, West Bengal, India';
+      const role = document.getElementById('reg-role')?.value || 'Top-Order Batter';
+      const bat = document.getElementById('reg-bat')?.value || 'Right-Hand Bat';
+      const bowl = document.getElementById('reg-bowl')?.value || 'Right-Arm Medium / Fast';
+      const tour = document.getElementById('reg-tour')?.value || 'Domestic Tournaments Only';
+
+      if (document.getElementById('preview-name')) document.getElementById('preview-name').textContent = name;
+      if (document.getElementById('preview-age')) document.getElementById('preview-age').textContent = age + (age !== '--' ? ' Yrs' : '');
+      if (document.getElementById('preview-location')) document.getElementById('preview-location').textContent = loc;
+      if (document.getElementById('preview-role')) document.getElementById('preview-role').textContent = role;
+      if (document.getElementById('preview-bat')) document.getElementById('preview-bat').textContent = bat;
+      if (document.getElementById('preview-bowl')) document.getElementById('preview-bowl').textContent = bowl;
+      if (document.getElementById('preview-tour')) document.getElementById('preview-tour').textContent = tour;
+    };
+
+    window.handlePhotoPreview = function(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const img = document.getElementById('preview-avatar');
+        const icon = document.getElementById('preview-avatar-icon');
+        if (img && icon) {
+          img.src = e.target.result;
+          img.classList.remove('hidden');
+          icon.classList.add('hidden');
+        }
+      };
+      reader.readAsDataURL(file);
+    };
+
+    // CMS Functions
+    window.handleAdminLogin = function(event) {
+      event.preventDefault();
+      const pass = document.getElementById('admin-passcode').value;
+      const role = document.getElementById('admin-role-select').value;
+      if (pass === 'ECC2026') {
+        APP_STATE.adminAuthenticated = true;
+        APP_STATE.adminRole = role;
+        showToast(`Authenticated as ${role}`, 'success');
+        navigateTo('admin');
+      } else {
+        showToast('Invalid passcode. Use demo code: ECC2026', 'error');
+      }
+    };
+
+    window.cmsAddTournament = function(event) {
+      event.preventDefault();
+      const fd = new FormData(event.target);
+      APP_STATE.tournaments.unshift({
+        id: 't-' + Date.now(),
+        name: fd.get('name'),
+        category: fd.get('category'),
+        location: fd.get('location'),
+        format: fd.get('format'),
+        criteria: 'Open to Registered Clubs & Squads',
+        schedule: fd.get('schedule'),
+        deadline: 'Registrations Open',
+        fee: 'Shared upon official prospectus',
+        prize: '[To be confirmed]',
+        status: 'Newly Published'
+      });
+      showToast('Tournament published live to Domestic Tournaments page!', 'success');
+      navigateTo('admin');
+    };
+
+    window.cmsAddArticle = function(event) {
+      event.preventDefault();
+      const fd = new FormData(event.target);
+      APP_STATE.news.unshift({
+        id: 'n-' + Date.now(),
+        title: fd.get('title'),
+        category: fd.get('category'),
+        date: 'Just Published',
+        author: APP_STATE.adminRole,
+        image: 'https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1000&q=80',
+        summary: fd.get('summary'),
+        content: fd.get('summary')
+      });
+      showToast('Article published live to News & Blog!', 'success');
+      navigateTo('admin');
+    };
+
+    window.toggleTourStatus = function(tourId) {
+      const tour = APP_STATE.tours.find(t => t.id === tourId);
+      if (tour) {
+        tour.status = tour.status === 'Proposed Tour' ? 'Confirmed Tour' : 'Proposed Tour';
+        showToast(`${tour.country} updated to: ${tour.status}`, 'success');
+        navigateTo('admin');
+      }
+    };
+
+    window.exportLeadsCSV = function() {
+      const headers = ['ID', 'Type', 'Name', 'Email', 'Phone', 'Details', 'Lead Source', 'Date'];
+      const rows = APP_STATE.submissions.map(s => [s.id, s.type, s.name, s.email, s.phone, `"${s.detail.replace(/"/g, '""')}"`, s.source, s.date]);
+      const csvContent = 'data:text/csv;charset=utf-8,' + [headers.join(','), ...rows.map(e => e.join(','))].join('\n');
+      const encodedUri = encodeURI(csvContent);
+      const link = document.createElement('a');
+      link.setAttribute('href', encodedUri);
+      link.setAttribute('download', 'Elite_Cricket_Club_Silpara_Leads.csv');
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      showToast('CSV export downloaded successfully.', 'success');
+    };
+
+    // =========================================================================
+    // 5. MODALS, WHATSAPP & TOAST HELPERS
+    // =========================================================================
+    window.openModal = function(html) {
+      const modal = document.getElementById('global-modal');
+      const content = document.getElementById('global-modal-content');
+      content.innerHTML = html;
+      modal.classList.remove('hidden');
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+    };
+
+    window.closeModal = function() {
+      document.getElementById('global-modal').classList.add('hidden');
+    };
+
+    document.getElementById('global-modal').addEventListener('click', function(e) {
+      if (e.target === this) closeModal();
+    });
+
+    window.openThankYouModal = function(refId, formType, name, email) {
+      openModal(`
+        <div class="p-8 text-center">
+          <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-4">
+            <i data-lucide="check-circle-2" class="w-9 h-9"></i>
+          </div>
+          <span class="px-3 py-1 rounded-full bg-brand-red/10 text-brand-red font-heading font-bold text-xs uppercase">Reference ID: ${refId}</span>
+          <h3 class="font-heading font-extrabold text-2xl text-brand-charcoal mt-3 mb-2">Submission Received, ${name}!</h3>
+          <p class="text-sm text-gray-600 leading-relaxed mb-5">
+            Thank you for submitting your <strong>${formType}</strong> to Elite Cricket Club, Silpara. An automated acknowledgement has been logged for <strong>${email}</strong> and routed to our Silpara operations desk.
+          </p>
+          <div class="p-3.5 rounded-xl bg-brand-light text-xs text-gray-500 mb-6">
+            Conversion & Lead Attribution Recorded: <strong>${APP_STATE.utmSource}</strong>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-3 justify-center">
+            <button onclick="closeModal()" class="px-6 py-3 rounded-xl bg-brand-charcoal text-white font-heading font-bold text-xs uppercase">Return to Page</button>
+            <button onclick="openWhatsAppChat('Follow-up on ${refId} (${formType})')" class="px-6 py-3 rounded-xl bg-emerald-600 text-white font-heading font-bold text-xs uppercase">Fast-Track on WhatsApp</button>
+          </div>
+        </div>
+      `);
+    };
+
+    window.openTournamentModal = function(tourId) {
+      const t = APP_STATE.tournaments.find(item => item.id === tourId);
+      if (!t) return;
+      openModal(`
+        <div class="p-6 sm:p-8">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full bg-brand-red text-white font-heading font-bold text-xs uppercase">${t.category}</span>
+            <button onclick="closeModal()" class="text-gray-400 hover:text-brand-charcoal"><i data-lucide="x" class="w-5 h-5"></i></button>
+          </div>
+          <h3 class="font-heading font-extrabold text-2xl text-brand-charcoal mb-1">${t.name}</h3>
+          <p class="text-xs text-gray-500 mb-5">${t.location} • ${t.format}</p>
+          <form onsubmit="closeModal(); handleFormSubmit(event, 'Tournament: ${t.name}')" class="space-y-3.5">
+            <input type="text" name="name" required placeholder="Club / Team Name or Player Name *" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm" />
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <input type="tel" name="phone" required placeholder="Captain / Manager Phone *" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm" />
+              <input type="email" name="email" required placeholder="Email Address *" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm" />
+            </div>
+            <textarea name="detail" rows="3" required placeholder="Specify squad size, city, and any tournament questions..." class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm"></textarea>
+            <button type="submit" class="w-full py-3.5 rounded-xl bg-brand-red hover:bg-brand-deep text-white font-heading font-bold text-xs uppercase tracking-wider">
+              Submit Tournament Enquiry
+            </button>
+          </form>
+        </div>
+      `);
+    };
+
+    window.openLightbox = function(galleryId) {
+      const item = APP_STATE.gallery.find(g => g.id === galleryId);
+      if (!item) return;
+      openModal(`
+        <div>
+          <div class="relative">
+            <img src="${item.img}" alt="${item.title}" class="w-full max-h-[65vh] object-cover" />
+            <button onclick="closeModal()" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-black/70 text-white flex items-center justify-center hover:bg-brand-red">
+              <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+          </div>
+          <div class="p-5 flex items-center justify-between">
+            <div>
+              <span class="text-xs font-bold uppercase text-brand-red">${item.category}</span>
+              <h3 class="font-heading font-bold text-lg text-brand-charcoal">${item.title}</h3>
+              <p class="text-xs text-gray-500">${item.location}</p>
+            </div>
+          </div>
+        </div>
+      `);
+    };
+
+    window.openArticleModal = function(articleId) {
+      const art = APP_STATE.news.find(a => a.id === articleId);
+      if (!art) return;
+      openModal(`
+        <div>
+          <div class="relative h-56">
+            <img src="${art.image}" alt="${art.title}" class="w-full h-full object-cover" />
+            <button onclick="closeModal()" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-black/70 text-white flex items-center justify-center hover:bg-brand-red">
+              <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+          </div>
+          <div class="p-6 sm:p-8">
+            <span class="px-3 py-1 rounded-full bg-brand-red/10 text-brand-red text-xs font-heading font-bold uppercase">${art.category}</span>
+            <h2 class="font-heading font-extrabold text-2xl text-brand-charcoal mt-3 mb-2">${art.title}</h2>
+            <div class="text-xs text-gray-500 mb-5">${art.date} • By ${art.author}</div>
+            <p class="text-sm text-gray-700 leading-relaxed whitespace-pre-line">${art.content}</p>
+          </div>
+        </div>
+      `);
+    };
+
+    window.openLegalModal = function(type) {
+      const legalDocs = {
+        privacy: {
+          title: 'Privacy Policy',
+          body: 'Elite Cricket Club, Silpara (Kolkata, West Bengal, India) respects the privacy of all registered players, partner clubs, corporate clients, and website visitors. Personal information collected via registration and enquiry forms (including name, contact details, playing profile, and travel preferences) is used solely to administer tournaments, international tour communications, and event coordination. We do not sell personal data to third parties.'
+        },
+        terms: {
+          title: 'Terms & Conditions',
+          body: 'By accessing the Elite Cricket Club, Silpara platform, users agree to provide accurate registration details and comply with tournament codes of conduct, host club regulations, and international travel documentation rules. All proposed tour schedules and tournament dates remain subject to formal confirmation circulars.'
+        },
+        disclaimer: {
+          title: 'Website & Selection Disclaimer',
+          body: 'IMPORTANT NOTICE: Elite Cricket Club, Silpara is an independent cricket organisation facilitating domestic tournaments, overseas cricket tours, and corporate sporting engagements. Registration or participation in our programmes provides competitive match exposure and does NOT guarantee professional cricket selection, state/national representation, franchise contracts, or employment.'
+        },
+        cookies: {
+          title: 'Cookie Policy',
+          body: 'This website utilises essential session storage and analytics-ready tags (Google Analytics 4, Google Tag Manager, Meta Pixel readiness) to measure campaign attribution (UTM tracking) and improve user experience. Users may manage consent preferences at any time via the Privacy & Analytics drawer.'
+        },
+        refund: {
+          title: 'Cancellation & Refund Policy',
+          body: 'Where tournament entry fees or confirmed international tour deposits are accepted via official invoicing, cancellation timelines, airline/hotel vendor deductions, and refund eligibility are governed by the specific signed Tournament Prospectus or Tour Agreement issued prior to payment.'
+        }
+      };
+      const doc = legalDocs[type] || legalDocs.privacy;
+      openModal(`
+        <div class="p-6 sm:p-8">
+          <div class="flex items-center justify-between border-b border-gray-200 pb-4 mb-4">
+            <h3 class="font-heading font-extrabold text-xl text-brand-charcoal">${doc.title}</h3>
+            <button onclick="closeModal()" class="text-gray-400 hover:text-brand-charcoal"><i data-lucide="x" class="w-5 h-5"></i></button>
+          </div>
+          <p class="text-sm text-gray-600 leading-relaxed mb-6">${doc.body}</p>
+          <button onclick="closeModal()" class="px-6 py-2.5 rounded-xl bg-brand-red text-white font-heading font-bold text-xs uppercase">Close Document</button>
+        </div>
+      `);
+    };
+
+    window.toggleMarketingDrawer = function() {
+      openModal(`
+        <div class="p-6 sm:p-8">
+          <div class="flex items-center justify-between border-b border-gray-200 pb-4 mb-4">
+            <h3 class="font-heading font-extrabold text-xl text-brand-charcoal">SEO, Tracking & Privacy Controls</h3>
+            <button onclick="closeModal()" class="text-gray-400 hover:text-brand-charcoal"><i data-lucide="x" class="w-5 h-5"></i></button>
+          </div>
+          <div class="space-y-3 text-xs mb-6">
+            <div class="p-3 rounded-xl bg-brand-light flex items-center justify-between">
+              <span class="font-bold">Schema.org SportsOrganization JSON-LD</span>
+              <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-700 font-bold">Injected</span>
+            </div>
+            <div class="p-3 rounded-xl bg-brand-light flex items-center justify-between">
+              <span class="font-bold">GA4 / GTM / Meta Pixel / Ads Conversion Hooks</span>
+              <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-700 font-bold">Ready</span>
+            </div>
+            <div class="p-3 rounded-xl bg-brand-light flex items-center justify-between">
+              <span class="font-bold">Active Session UTM Attribution</span>
+              <span class="font-semibold text-brand-red">${APP_STATE.utmSource}</span>
+            </div>
+          </div>
+          <div class="flex items-center justify-between pt-3 border-t border-gray-200">
+            <span class="text-xs text-gray-600">Analytics & Remarketing Consent</span>
+            <button onclick="APP_STATE.consentGiven = !APP_STATE.consentGiven; showToast('Consent preference updated.', 'info'); closeModal();"
+              class="px-4 py-2 rounded-lg bg-brand-charcoal text-white text-xs font-bold">
+              ${APP_STATE.consentGiven ? 'Consent Active (Toggle)' : 'Consent Paused (Toggle)'}
+            </button>
+          </div>
+        </div>
+      `);
+    };
+
+    window.openWhatsAppChat = function(context) {
+      const msg = encodeURIComponent(`Hello Elite Cricket Club, Silpara! I would like to enquire regarding: ${context}.`);
+      showToast(`Opening WhatsApp Desk for "${context}"...`, 'info');
+      window.open(`https://wa.me/${APP_STATE.contactInfo.whatsapp}?text=${msg}`, '_blank', 'noopener,noreferrer');
+    };
+
+    window.showToast = function(message, type = 'info') {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      const borderCol = type === 'success' ? 'border-emerald-500' : type === 'error' ? 'border-brand-red' : 'border-brand-gold';
+      toast.className = `pointer-events-auto bg-brand-dark text-white px-4 py-3 rounded-xl shadow-2xl border-l-4 ${borderCol} text-xs flex items-center justify-between fade-in`;
+      toast.innerHTML = `<span>${message}</span>`;
+      container.appendChild(toast);
+      setTimeout(() => toast.remove(), 3800);
+    };
+
+    // =========================================================================
+    // 6. INITIALIZE APPLICATION ON LOAD
+    // =========================================================================
+    function initApp() {
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+      window.navigateTo('home');
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initApp);
+    } else {
+      initApp();
+    }
+  </script>
+</body>
+</html>
